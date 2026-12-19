@@ -1,5 +1,20 @@
 export const isAz = new URLSearchParams(location.search).get('lang') === 'az';
 const dictionary: Record<string,string> = {
+'منبع زندگی‌نامه':'Bioqrafiyanın mənbəyi',
+'مشاهده در آپارات':'Aparatda izləyin',
+'۵۲ دقیقه':'52 dəq',
+'۲۵ دقیقه':'25 dəq',
+'خرید از طاقچه':'Taaghche-dən al',
+'خرید از کتابراه':'Ketabrah-dan al',
+'خرید از فیدیبو':'Fidibo-dan al',
+'لینک خرید تأیید نشده':'Alış keçidi təsdiqlənməyib',
+'حسن ریاضی، که بعدها با تخلص ایلدیریم شناخته شد، در بهمن‌ماه ۱۳۳۷ در روستای جمال‌آبادِ شهرستان سراب چشم به جهان گشود.':'Sonralar İldırım təxəllüsü ilə tanınan Həsən Riyazi 1959-cu ilin yanvar–fevral aylarında Sərab rayonunun Camalabad kəndində doğuldu.',
+'سال‌های تحصیل ابتدایی را در هریس و مهربان و دبیرستان را در تبریز گذراند. پس از آن در رشتهٔ پزشکی به تحصیل ادامه داد.':'İbtidai məktəbi Heris və Mehribanda, orta məktəbi Təbrizdə bitirdi. Sonra tibb təhsili aldı.',
+'فعالیت‌های ادبی و فرهنگی خود را به‌طور جدی در حوزهٔ زبان ترکی آذربایجانی آغاز کرد. در کنار سرودن شعر، به نگارش مقالات، نقد و ترجمهٔ ادبی پرداخت.':'Azərbaycan türkcəsi sahəsində ədəbi və mədəni fəaliyyətə ciddi şəkildə başladı; şeirlə yanaşı məqalə, tənqid və ədəbi tərcümə ilə məşğul oldu.',
+'از نویسندگان نشریهٔ یولداش بود و در شکل‌گیری انجمن‌های ادبی آذربایجانی تهران مشارکت داشت.':'Yoldaş nəşrinin müəlliflərindən idi və Tehranda Azərbaycan ədəbi dərnəklərinin yaradılmasında iştirak etdi.',
+'سردبیری فصلنامهٔ دوزبانهٔ آذری را بر عهده گرفت و دبیر انجمن ادبی فرهنگی حبیب ساهر بود. در این سال‌ها فعالیت ادبی، فرهنگی و ترجمه را دنبال کرد.':'İkidilli Azəri dərgisinin baş redaktoru və Həbib Sahir ədəbi-mədəni dərnəyinin katibi oldu. Bu illərdə ədəbi, mədəni və tərcümə fəaliyyətini davam etdirdi.',
+'در مرداد ۱۴۰۰ در تهران درگذشت. کتاب‌ها، اشعار و فعالیت‌های فرهنگی او بخشی از میراث ادبی آذربایجان به یادگار مانده‌اند.':'2021-ci ilin avqustunda Tehranda vəfat etdi. Kitabları, şeirləri və mədəni fəaliyyəti Azərbaycan ədəbi irsinin bir hissəsi kimi qaldı.',
+
 'رفتن به محتوا':'Məzmuna keç',
 'یادمان ایلدیریم':'İldırımın xatirəsi',
 'حسن ریاضی':'Həsən Riyazi',

@@ -4,6 +4,13 @@ const data=entries(),full=texts();validate(data,full);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const root='https://sahandse.github.io/hasanriyazi/';
 const base=readFileSync('dist/index.html','utf8');
+const defaultImage='https://upload.wikimedia.org/wikipedia/commons/c/c6/%D8%AD%D8%B3%D9%86_%D8%B1%DB%8C%D8%A7%D8%B6%DB%8C_%28%D8%A7%DB%8C%D9%84%D8%AF%DB%8C%D8%B1%DB%8C%D9%85%29.jpg';
+const gallery=JSON.parse(readFileSync('src/gallery-data.ts','utf8').match(/export const webPhotos: GalleryPhoto\[\] = (\[[\s\S]*\]);\s*$/)[1].replace(/,\s*\]$/,']'));
+const shareImages=[defaultImage,...gallery.filter(p=>p.group==='portrait').map(p=>p.src)];
+const order=[...data.filter(p=>p.source==='ishiq'),...data.filter(p=>p.source==='blog')];
+const photoIndices=new Map(order.map((p,i)=>[p.key,i]));
+const shareMeta=(img,type='website')=>`<meta property="og:image" content="${esc(img)}"><meta property="og:image:alt" content="Hassan Riyazi (Ildirim)"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(img)}">`;
+
 const locales=[
  ['fa','rtl','fa_IR','حسن ریاضی (ایلدیریم) | یادمان زندگی و آثار','زندگی‌نامه، آثار، مصاحبه‌ها، آرشیو وبلاگ توت آغاجی و یادبود حسن ریاضی.'],
  ['az','ltr','az_AZ','Həsən Riyazi (İldırım) | Xatirə','Həsən Riyazinin həyatı, əsərləri, müsahibələri və Tut ağacı bloqunun arxivi.'],
@@ -12,6 +19,7 @@ const locales=[
 for(const [lang,dir,locale,title,description] of locales){
  const path=lang==='fa'?'':lang+'/';const url=root+path;
  let html=base.replace(/<html lang="[^"]*" dir="[^"]*">/, `<html lang="${lang}" dir="${dir}">`).replace(/<title>.*?<\/title>/,`<title>${title}</title>`).replace(/(<meta name="description" content=")[^"]*/, '$1'+description).replace(/(<meta property="og:title" content=")[^"]*/,'$1'+title).replace(/(<meta property="og:description" content=")[^"]*/,'$1'+description).replace(/(<meta property="og:locale" content=")[^"]*/,'$1'+locale).replace(/(<meta property="og:url" content=")[^"]*/,'$1'+url).replace(/(<link rel="canonical" href=")[^"]*/,'$1'+url);
+ html=html.replace('</head>',shareMeta(defaultImage)+'</head>');
  html=html.replace('<div id="app"></div>',`<div id="app"></div><noscript><main><h1>${title}</h1><p>${description}</p><a href="https://hasanildirim.blogfa.com/">Tut Aghaji · Blog</a><p>${locales.map(([l,,,t])=>`<a href="${root}${l==='fa'?'':l+'/'}">${t}</a>`).join(' · ')}</p></main></noscript>`);
  if(path){mkdirSync('dist/'+path,{recursive:true});html=html.replaceAll('./assets/','../assets/');}
  writeFileSync('dist/'+path+'index.html',html);
@@ -25,6 +33,8 @@ for(const [lang,dir,locale,title,description] of locales){
   const desc=esc(post.title+' — '+source+' — '+blogTitle);
   const localText=full[post.key];
   let page=journal.replace(/<title>.*?<\/title>/,'<title>'+articleTitle+'</title>').replace(/(<meta property="og:title" content=")[^"]*/,'$1'+articleTitle).replace(/(<meta property="og:description" content=")[^"]*/,'$1'+desc).replace(/(<meta name="description" content=")[^"]*/,'$1'+desc).replace(/(<link rel="canonical" href=")[^"]*/,'$1'+url).replace(/(<meta property="og:url" content=")[^"]*/,'$1'+url).replace(/(hreflang="[^"]+" href="https:\/\/sahandse.github.io\/hasanriyazi\/(?:az\/|en\/)?blog\/)"/g,'$1'+post.key+'/"').replace(/(href|src)="((?:\.\.\/)+)assets\//g,'$1="../$2assets/');
+  const image=shareImages[(photoIndices.get(post.key)??0)%shareImages.length];
+  page=page.replace(shareMeta(defaultImage),shareMeta(image)).replace('<meta property="og:type" content="website">','<meta property="og:type" content="article">');
   // Index full authorized articles only. Archive previews retain shareable metadata but avoid thin-content indexing.
   if(!localText)page=page.replace('</head>','<meta name="robots" content="noindex,follow"></head>');
   page=page.replace(/<noscript>[\s\S]*?<\/noscript>/,`<noscript><main><h1>${esc(post.title)}</h1>${localText?`<p style="white-space:pre-wrap" dir="rtl">${esc(localText)}</p>`:''}<a href="${esc(post.url)}">${source} — ${lang==='fa'?'منبع اصلی':lang==='az'?'Orijinal mənbə':'Original source'}</a></main></noscript>`);

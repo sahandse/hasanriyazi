@@ -7,8 +7,8 @@ const photos=[
  {src:portrait.src,source:portrait.source,credit:l('روشن نوروزی · ویکی‌مدیا','Rövşən Novruzi · Wikimedia','Roshan Norouzi · Wikimedia'),license:true},
  ...webPhotos.filter(p=>p.group==='portrait').map(p=>({src:p.src,source:p.source,credit:p.publisher==='anadolu'?l('خبرگزاری آناتولی','Anadolu Agentliyi','Anadolu Agency'):p.publisher==='kar'?l('نشریه کار','Kar','Kar Online'):'Az English News',license:false}))
 ];
-export function journalPhoto(id:number,large=false,url=''){
- const photo=photos[((id%photos.length)+photos.length)%photos.length];
+export function journalPhoto(id:number,large=false,url='',variant=id){
+ const photo=photos[((variant%photos.length)+photos.length)%photos.length];
  const alt=l('تصویر حسن ریاضی (ایلدیریم)','Həsən Riyazinin portreti','Portrait of Hassan Riyazi');
  const img=`<img src="${e(photo.src)}" alt="${alt}" loading="${large?'eager':'lazy'}" decoding="async" referrerpolicy="no-referrer">`;
  return `<figure class="journal-photo ${large?'journal-photo-large':''}" data-photo-id="${id}">${url?`<a class="journal-photo-link" href="${e(url)}" tabindex="-1" aria-hidden="true">${img}</a>`:img}<figcaption>${l('منبع عکس','Foto mənbəyi','Photo source')}: <a href="${e(photo.source)}" target="_blank" rel="noopener noreferrer">${e(photo.credit)} ↗</a>${photo.license?' · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>':''}</figcaption></figure>`;

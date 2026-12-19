@@ -37,11 +37,3 @@ export const videos = [
   { id:'c73e366', title:'قوجامان تبریز – حسن ریاضی (ترکی)، بخش اول', duration:'۵۲ دقیقه', date:'۲۰ آذر ۱۳۹۷', poster:'https://static.cdn.asset.aparat.com/avt/12934955-8102-l__5368.jpg?width=900&quality=90&secret=4h0kjcsTpMafNGWngfYZ4Q', url:'https://www.aparat.com/v/c73e366' },
   { id:'rGRjU', title:'قوجامان تبریز – حسن ریاضی (ترکی)، بخش دوم', duration:'۲۵ دقیقه', date:'۱۰ دی ۱۳۹۷', poster:'https://static.cdn.asset.aparat.com/avt/13162461-8835-l__8493.jpg?width=900&quality=90&secret=72RDlzSkrLyhMFyhd7_06A', url:'https://www.aparat.com/v/rGRjU' }
 ];
-// تصاویر گزارش عمومی سالگرد ۱۴۰۱، با ارجاع به میزبان اصلی. تصاویر تشییع جداگانه اضافه می‌شوند.
-export const gallery = ['Riyazi-2','Riyazi-3','Riyazi-4','Həsən-Ildirim-5','Həsən-Ildirim-4','Həsən-Ildirim-2','Həsən-Ildirim-3','Riyazi-5','Həsən-Ildirim-1'].map(name=>({
- src: `https://ishiq.net/storage/2022/08/${name}.jpeg`,
- thumb: `https://ishiq.net/storage/2022/08/${name}-150x150.jpeg`,
- caption:'سالگرد درگذشت · مرداد ۱۴۰۱',
- credit:'سایت ایشیق',
- source:sources[1].url
-}));

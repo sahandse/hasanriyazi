@@ -38,3 +38,29 @@
 .reader-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}.reader-tools button{font-size:13px;min-height:44px}.font-tools{display:flex;gap:6px}.reader-tools button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.reading-focus>.header,.reading-focus #app>.header,.reading-focus #app>footer,.reading-focus .journal-page>.section-heading,.reading-focus .journal-page>.journal-grid{display:none}.reading-focus .journal-page{padding-top:20px}.reading-focus .journal-detail{max-width:960px}.reading-focus .journal-live-text iframe{height:83vh}.footer-links{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;align-items:center;font-size:12px}.journal-search input{min-height:48px}.journal-home:focus-visible,.journal-save:focus-visible,.journal-filters button:focus-visible,.journal-sources button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:580px){.footer-links{justify-content:flex-start;gap:12px}.reader-tools{gap:7px}.reader-tools .secondary{padding:8px 11px}.reading-focus .journal-page{padding-top:10px}}
 @media print{body{background:white!important;color:black!important}#app>.header,#app>footer,.journal-page>.section-heading,.journal-page>.journal-grid,.journal-home,.reader-tools,.journal-detail-actions,.journal-save,.journal-author img{display:none!important}.journal-page,.journal-detail{width:100%;margin:0;padding:0;max-width:none}.journal-fulltext{background:white;border:0;padding:0;color:black!important}.journal-detail h1{font-size:25px}.journal-attribution{background:white;border:0;border-top:1px solid #999;padding:12px 0;color:black!important;break-inside:avoid}.journal-attribution a{background:transparent;color:black!important;border:0}.journal-attribution strong{color:black!important}.journal-attribution a:after{content:" (" attr(href) ")";font-size:10px;overflow-wrap:anywhere;direction:ltr}.journal-live-text{display:none}}
+
+/* Documented photo albums */
+.gallery-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.gallery-tabs button{display:flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:13px;font-weight:650;line-height:1.55;text-align:start}
+.gallery-tabs small{font-size:11px;padding:2px 6px;border-radius:20px;background:var(--soft);color:var(--muted);white-space:nowrap}
+.gallery-tabs button[aria-pressed=true]{background:var(--dark);color:#fff7e6;border-color:var(--dark)}
+.gallery-tabs button[aria-pressed=true] small{background:#ffffff20;color:#fff7e6}
+#gallery-info{min-height:34px;margin-bottom:17px}
+#gallery-grid{scroll-margin-top:100px;grid-template-columns:repeat(3,minmax(0,1fr))}
+#gallery-grid figure{width:100%;max-width:none;min-width:0}
+#gallery-grid .photo-button{position:relative;display:grid;place-items:center;aspect-ratio:4/3;min-height:0;background:var(--bg);overflow:hidden}
+#gallery-grid .photo-button img{height:100%;width:100%;object-fit:contain;object-position:center;transition:opacity .2s}
+#gallery-grid .photo-button img[hidden],.lightbox-photo[hidden]{display:none}
+.gallery-zoom{position:absolute;inset-block-end:9px;inset-inline-end:9px;border-radius:50%;background:#161c18b8;color:white;width:30px;height:30px;display:grid;place-items:center;font-size:21px;line-height:1}
+#gallery-grid figcaption strong,.lightbox-caption strong{display:block;color:var(--ink);font-weight:680;font-size:13px;margin-bottom:4px}
+#gallery-grid figcaption a,.lightbox-caption a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.gallery-pagination{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:24px}
+.gallery-pagination button:disabled{opacity:.42;cursor:default}
+.gallery-pagination span{color:var(--muted);font-size:13px;white-space:nowrap}
+.gallery-disclaimer{font-size:12px;color:var(--muted);margin-top:20px;text-align:center}
+.lightbox-image{min-height:90px;display:grid;place-items:center}
+.lightbox-caption{padding:10px 0;text-align:center;color:var(--muted);font-size:13px}
+.gallery-image-message{padding:14px;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:850px){#gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.gallery-tabs{gap:6px}.gallery-tabs button{font-size:11px;padding:8px;gap:5px}#gallery-grid{gap:10px}#gallery-grid figcaption strong{font-size:12px}.gallery-pagination{gap:9px}.gallery-pagination button{padding:8px 11px;font-size:12px}.gallery-disclaimer{text-align:start}}
+@media(max-width:350px){#gallery-grid{grid-template-columns:1fr}}

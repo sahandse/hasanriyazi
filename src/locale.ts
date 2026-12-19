@@ -144,7 +144,7 @@ const azeri: Record<string,string> = {
 };
 const dictionary=language==='en'?english:azeri;
 export function tr(value: string) { return language==='fa'?value:(dictionary[value] ?? value); }
-function replaceText(value:string){ const trimmed=value.trim(); const translated=dictionary[trimmed]; if(translated)return value.replace(trimmed,translated); if(trimmed.startsWith('پخش '))return (isEn?'Play: ':'İzlə: ')+tr(trimmed.slice(4)); if(trimmed.startsWith('جلد '))return isEn?'Cover of '+tr(trimmed.slice(4)):tr(trimmed.slice(4))+' üz qabığı';return value; }
+function replaceText(value:string){ const trimmed=value.trim(); const translated=dictionary[trimmed]; if(translated)return value.replace(trimmed,translated); if(trimmed.endsWith(' ·')){const caption=dictionary[trimmed.slice(0,-2).trim()];if(caption)return value.replace(trimmed,caption+' ·')} if(trimmed.startsWith('پخش '))return (isEn?'Play: ':'İzlə: ')+tr(trimmed.slice(4)); if(trimmed.startsWith('جلد '))return isEn?'Cover of '+tr(trimmed.slice(4)):tr(trimmed.slice(4))+' üz qabığı';return value; }
 export function localize(root:Node=document.body){
  if(language==='fa')return;
  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;n.nodeValue=replaceText(n.nodeValue??'')}

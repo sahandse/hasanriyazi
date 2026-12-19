@@ -1,4 +1,5 @@
 import './style.css';
+import {initJournal,journalRoute,journalURL} from './journal';
 import {archiveMarkup,initArchive,bookURL,initBookPage,subtitleMarkup,l} from './archive';
 import {language, languages, languageURL, matchesTitle, applyLocaleMetadata, tr, localize} from './locale';
 applyLocaleMetadata();
@@ -6,9 +7,9 @@ import { portrait, sources, timeline, books, stores, videos, gallery } from './d
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const ext = 'target="_blank" rel="noopener noreferrer"';
 const arrow = '<span aria-hidden="true">↗</span>';
-const nav = [['life','زندگی‌نامه'],['works','آثار'],['interviews','مصاحبه‌ها'],['gallery','آلبوم'],['archive',l('آرشیو','Arxiv','Archive')],['guestbook',l('یادبود','Xatirə','Guestbook')]];
+const nav = [['life','زندگی‌نامه'],['works','آثار'],['interviews','مصاحبه‌ها'],['gallery','آلبوم'],['archive',l('وبلاگ','Bloq','Blog')],['guestbook',l('یادبود','Xatirə','Guestbook')]];
 app.innerHTML = `
-<header class="header"><div class="shell nav"><a class="brand" href="#home"><span class="mark">ا</span><span>یادمان ایلدیریم<small>حسن ریاضی</small></span></a><nav id="nav" aria-label="منوی اصلی">${nav.map(([id,label])=>`<a href="#${id}">${label}</a>`).join('')}</nav><div class="actions"><details class="language-menu"><summary class="language" aria-label="زبان سایت"><span>${language.toUpperCase()}</span><span class="lang-chevron" aria-hidden="true">⌄</span></summary><div class="language-options" aria-label="زبان سایت">${languages.map(l=>`<a href="${languageURL(l.id)}" lang="${l.id}" dir="${l.id==="fa"?"rtl":"ltr"}" ${l.id===language?'aria-current="true"':""}>${l.label}${l.id===language?'<span aria-hidden="true">✓</span>':""}</a>`).join("")}</div></details><button id="theme" class="icon" aria-label="تغییر حالت نمایش">☾</button><button id="menu" class="icon mobile" aria-label="باز کردن منو" aria-expanded="false">☰</button></div></div></header>
+<header class="header"><div class="shell nav"><a class="brand" href="#home"><span class="mark">ا</span><span>یادمان ایلدیریم<small>حسن ریاضی</small></span></a><nav id="nav" aria-label="منوی اصلی">${nav.map(([id,label])=>`<a href="${id==='archive'?journalURL():'#'+id}">${label}</a>`).join('')}</nav><div class="actions"><details class="language-menu"><summary class="language" aria-label="زبان سایت"><span>${language.toUpperCase()}</span><span class="lang-chevron" aria-hidden="true">⌄</span></summary><div class="language-options" aria-label="زبان سایت">${languages.map(l=>`<a href="${languageURL(l.id)}" lang="${l.id}" dir="${l.id==="fa"?"rtl":"ltr"}" ${l.id===language?'aria-current="true"':""}>${l.label}${l.id===language?'<span aria-hidden="true">✓</span>':""}</a>`).join("")}</div></details><button id="theme" class="icon" aria-label="تغییر حالت نمایش">☾</button><button id="menu" class="icon mobile" aria-label="باز کردن منو" aria-expanded="false">☰</button></div></div></header>
 <main id="main">
 <section class="hero shell" id="home"><div class="hero-copy"><div class="eyebrow"><span></span> یادمان زندگی و آثار</div><h1>حسن ریاضی<em>ایلدیریم</em></h1><p class="az" lang="az" dir="ltr">Həsən Riyazi · İldırım</p><p class="dates">بهمن ۱۳۳۷ <i></i> مرداد ۱۴۰۰</p><p class="lead">شاعر، نویسنده، مترجم و روزنامه‌نگار آذربایجانی؛ زندگی‌ای در پیوند با زبان، ادبیات و فرهنگ.</p><div class="hero-buttons"><a class="primary" href="#life">روایت زندگی <span>←</span></a><a class="secondary" href="#works">مرور آثار</a></div></div><figure class="portrait"><div class="image-frame"><img id="portrait" src="${portrait.src}" alt="تصویر واقعی حسن ریاضی (ایلدیریم)" fetchpriority="high"><div class="image-caption">حسن ریاضی (ایلدیریم)<span>۲۰۱۴</span></div></div><figcaption><a href="${portrait.source}" ${ext}>${portrait.credit}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" ${ext}>مجوز تصویر</a></figcaption></figure></section>
 <section class="section shell life-section" id="life"><div class="section-heading life-heading"><div><span class="kicker">زندگی‌نامه</span><h2>از جمال‌آباد تا جهان کلمات</h2></div><a class="source-button" href="${sources[0].url}" ${ext}>منبع زندگی‌نامه ${arrow}</a></div><ol class="timeline linear-timeline">${timeline.map(t=>`<li><div class="year">${t.year}</div><div class="timeline-content"><h3>${t.title}</h3><p>${t.text}</p></div></li>`).join('')}</ol></section>
@@ -54,7 +55,7 @@ document.querySelector('#share')?.addEventListener('click',async()=>{const statu
 
 localize(document.body);
 initArchive();
-initBookPage();
+if(journalRoute)initJournal();else {initBookPage();initJournal();}
 const langMenu=document.querySelector<HTMLDetailsElement>('.language-menu')!;
 document.addEventListener('click',e=>{if(e.target instanceof Node&&!langMenu.contains(e.target))langMenu.open=false});
 langMenu.addEventListener('keydown',e=>{if(e.key==='Escape'){langMenu.open=false;langMenu.querySelector('summary')?.focus()}});

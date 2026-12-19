@@ -1,0 +1,41 @@
+import { portraitData } from './portrait';
+export const portrait = {
+  src: portraitData,
+  fallback: portraitData,
+  source: 'https://commons.wikimedia.org/wiki/File:حسن_ریاضی_(ایلدیریم).jpg',
+  credit: 'روشن نوروزی · ۹ سپتامبر ۲۰۱۴ · CC BY-SA 4.0 · تغییر اندازه'
+};
+export const sources = [
+  { title: 'زندگی‌نامه در ویکی‌پدیا', url: 'https://fa.wikipedia.org/wiki/حسن_ریاضی', type: 'زندگی‌نامه' },
+  { title: 'یادداشت ایشیق درباره ایلدیریم', url: 'https://ishiq.net/xəbər/31085/دوکتور-حسن-ریاضیایلدیریمین-ایتگیسی.html', type: 'یادبود' },
+  { title: 'گزارش درگذشت در ایسنا', url: 'https://www.isna.ir/news/1400052819670/درگذشت-حسن-ریاضی-ایلدیریم-بر-اثر-کرونا', type: 'خبر' },
+  { title: 'گزارش خبرگزاری آناتولی', url: 'https://h.aa.com.tr/fa/ایران/درگذشت-حسن-ریاضی-بر-اثر-کرونا/2340018', type: 'خبر' },
+  { title: 'حسن ایلدیریم؛ شاعر و نویسنده', url: 'https://azenglishnews.com/حسن-ایلدیریم-شاعر-و-نویسنده-سرشناس-آ/amp/', type: 'زندگی‌نامه' }
+];
+export const timeline = [
+  { year: '۱۳۳۷', title: 'آغاز زندگی', text: 'تولد در بهمن‌ماه در روستای جمال‌آباد، شهرستان سراب.' },
+  { year: 'دوران تحصیل', title: 'از هریس تا تبریز', text: 'دوران مدرسه در هریس، مهربان و تبریز؛ ادامهٔ تحصیل در رشتهٔ پزشکی.' },
+  { year: '۱۳۵۴', title: 'آغاز فعالیت ادبی', text: 'پیگیری جدی شعر، نگارش و فرهنگ ترکی آذربایجانی.' },
+  { year: 'پس از انقلاب', title: 'نشریه یولداش', text: 'همکاری در نگارش نشریه و مشارکت در انجمن‌های ادبی آذربایجانی تهران.' },
+  { year: '۱۳۸۲', title: 'فصلنامه آذری', text: 'سردبیری نشریهٔ دوزبانه آذری و فعالیت در انجمن فرهنگی ادبی حبیب ساهر.' },
+  { year: '۱۴۰۰', title: 'وداع', text: 'درگذشت در مردادماه، در تهران؛ به یادگار ماندن آثار ادبی و فرهنگی.' }
+];
+export const stores = [
+  {name:'طاقچه', url:'https://taaghche.com/author/حسن-ریاضی--ایلدیریم-'},
+  {name:'کتابراه',url:'https://ketabrah.com/author/46956-حسن-ریاضی'},
+  {name:'فیدیبو',url:'https://fidibo.com/contributors/66053-حسن-ریاضی-ایلدیریم'}
+];
+export const books = [
+  { title:'یاغیش یوخوسو', type:'شعر', publisher:'موغام', url:'https://taaghche.com/book/107128/یاغیش-یوخوسو', color:'#38564d', cover:'https://img.taaghche.com/frontCover/107128.jpg', ketabrah:'https://ketabrah.com/book/60023-کتاب-یاغیش-یوخوسو', fidibo:'https://fidibo.com/book/125080-یاغیش-یوخوسو' },
+  { title:'گوزلریمدن آسیلدیم', type:'شعر', publisher:'موغام', url:'https://taaghche.com/book/107120/گوزلریمدن-آسیلدیم', color:'#715345', cover:'https://img.taaghche.com/frontCover/107120.jpg', ketabrah:'https://ketabrah.com/book/61229-کتاب-گوزلریمدن-آسیلدیم', fidibo:'https://fidibo.com/book/125190-گوزلریمدن-آسیلدیم' },
+  { title:'ایل لر، ایزلر', type:'شعر', publisher:'موغام', url:'https://taaghche.com/book/142763/ایل-لر،-ایزلر', color:'#a57b43', cover:'https://img.taaghche.com/frontCover/142763.jpg', ketabrah:'https://ketabrah.com/book/74007-کتاب-ایللر-ایزلر', fidibo:'' },
+  { title:'اولدوزلار، باخیش لار', type:'شعر', publisher:'موغام', url:'https://taaghche.com/book/142765/اولدوزلار،-باخیش-لار', color:'#3c465a', cover:'https://img.taaghche.com/frontCover/142765.jpg', ketabrah:'https://ketabrah.com/book/74008-کتاب-اولدوزلار-باخیش-لار', fidibo:'' },
+  { title:'آنا دیلی', type:'زبان‌شناسی', publisher:'آیین نگارش و دستور زبان ترکی آذربایجانی', url:'', color:'#6b6860', cover:'', ketabrah:'', fidibo:'' },
+  { title:'شناختنامه ناظم حکمت', type:'پژوهش', publisher:'مجموعهٔ سه‌جلدی؛ در منابع سال ۱۴۰۰ به عنوان اثر در دست چاپ معرفی شده است.', url:'', color:'#77574e', cover:'', ketabrah:'', fidibo:'' }
+];
+export const videos = [
+  { id:'c73e366', title:'قوجامان تبریز – حسن ریاضی (ترکی)، بخش اول', duration:'۵۲ دقیقه', date:'۲۰ آذر ۱۳۹۷', poster:'https://static.cdn.asset.aparat.com/avt/12934955-8102-l__5368.jpg?width=900&quality=90&secret=4h0kjcsTpMafNGWngfYZ4Q', url:'https://www.aparat.com/v/c73e366' },
+  { id:'rGRjU', title:'قوجامان تبریز – حسن ریاضی (ترکی)، بخش دوم', duration:'۲۵ دقیقه', date:'۱۰ دی ۱۳۹۷', poster:'https://static.cdn.asset.aparat.com/avt/13162461-8835-l__8493.jpg?width=900&quality=90&secret=72RDlzSkrLyhMFyhd7_06A', url:'https://www.aparat.com/v/rGRjU' }
+];
+// تصاویر تأییدشدهٔ مراسم را پس از دریافت به این آرایه اضافه کنید.
+export const gallery: {src:string; caption:string; credit:string}[] = [];

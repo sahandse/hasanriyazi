@@ -5,7 +5,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/38160/%da%af%d9%88%d9%86%d9%87%d8%a8%d8%a7%d8%ae%d8%a7%d9%86.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۲۵ مرداد ۱۴۰۵",
+    "related": false
   },
   {
     "id": 37684,
@@ -13,7 +16,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/37684/%db%8c%d8%a6%d8%b1-%d8%a8%d8%a7%d8%ba%db%8c%d8%b1%db%8c%d8%b1-%da%af%d8%a4%db%8c-%d8%a8%d8%a7%d8%ba%db%8c%d8%b1%db%8c%d8%b1-3.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۱۹ اسفند ۱۴۰۴",
+    "related": false
   },
   {
     "id": 37584,
@@ -21,7 +27,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/37584/%d9%8a%d8%a7%d8%b3%d8%a7%d9%82-%d8%a7%d8%a6%d8%aa-%da%af%d9%88%d8%b1%d9%88%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۱۴ دی ۱۴۰۴",
+    "related": false
+  },
+  {
+    "id": 37281,
+    "title": "«حسن ایلدیریم»؛ اوچوشو سئون شاعر",
+    "url": "https://ishiq.net/yaddast/37281/حسن-ایلدیریم؛-اوچوشو-سئون-شاعر.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "همت شهبازی",
+    "date": "پنجشنبه ۱ آبان ۱۴۰۴",
+    "related": true
   },
   {
     "id": 37154,
@@ -29,23 +49,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/37154/%da%af%d9%88%d9%86-%da%af%d9%84%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
-  },
-  {
-    "id": 9478,
-    "title": "اوشوتمه‌لر ایچینده ایستکلریم – (محاربه‌یه قارشی شعرلر)",
-    "url": "https://ishiq.net/kitab/9478/%d8%a7%d9%88%d8%b4%d9%88%d8%aa%d9%85%d9%87%e2%80%8c%d9%84%d8%b1-%d8%a7%db%8c%da%86%db%8c%d9%86%d8%af%d9%87-%d8%a7%db%8c%d8%b3%d8%aa%da%a9%d9%84%d8%b1%db%8c%d9%85-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c.html",
-    "category": "book",
-    "month": "",
-    "source": "ishiq"
-  },
-  {
-    "id": 9403,
-    "title": "یئر باغیریر… گؤی باغیریر",
-    "url": "https://ishiq.net/seir/9403/%db%8c%d8%a6%d8%b1-%d8%a8%d8%a7%d8%ba%db%8c%d8%b1%db%8c%d8%b1-%da%af%d8%a4%db%8c-%d8%a8%d8%a7%d8%ba%db%8c%d8%b1%db%8c%d8%b1-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
-    "category": "poem",
-    "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۹ شهریور ۱۴۰۴",
+    "related": false
   },
   {
     "id": 36147,
@@ -53,7 +60,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/36147/%d8%a7%d8%a4%d8%b2%d9%88%d9%85%d9%84%d9%88-%d8%a8%db%8c%d8%b2%d9%84%db%8c%da%a9.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۲۷ آذر ۱۴۰۳",
+    "related": false
   },
   {
     "id": 35976,
@@ -61,7 +71,32 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/35976/%da%af%db%8c%d9%84%d8%a6%db%8c%d9%84%db%8c.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۲۷ آبان ۱۴۰۳",
+    "related": false
+  },
+  {
+    "id": 35935,
+    "title": "دوکتور «مرتضی مجدفر» علمی تدقیقات خدمتلرینه گوره عزیزلندی",
+    "url": "https://ishiq.net/xəbər/35935/دوکتور-مرتضی-مجدفر-علمی-تدقیقات-خدم.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۵ آبان ۱۴۰۳",
+    "related": true
+  },
+  {
+    "id": 35703,
+    "title": "«حسن ریاضی» اونودولماز بیر دوشونجه و یولون صاحیبی",
+    "url": "https://ishiq.net/yaddast/35703/حسن-ریاضیایلدیریم-اونودولماز-بیر-دوش.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "علیرضا ذیحق",
+    "date": "پنجشنبه ۱۲ مهر ۱۴۰۳",
+    "related": true
   },
   {
     "id": 35495,
@@ -69,7 +104,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/35495/%d8%a8%d8%a7%d8%b1%db%8c%d8%b4%d9%85%db%8c%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۳ شهریور ۱۴۰۳",
+    "related": false
+  },
+  {
+    "id": 35426,
+    "title": "«حسن ایلدیریم»ین خاطیره‌سی عزیزلندی",
+    "url": "https://ishiq.net/xəbər/35426/حسن-ایلدیریمین-خاطیرهسی-عزیزلندی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۲۷ مرداد ۱۴۰۳",
+    "related": true
   },
   {
     "id": 35385,
@@ -77,7 +126,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/35385/%d8%a8%d8%a7%d8%b4%d9%82%d8%a7-%d9%81%d8%b5%db%8c%d9%84.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۷ مرداد ۱۴۰۳",
+    "related": false
   },
   {
     "id": 35085,
@@ -85,7 +137,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/35085/%d8%af%d9%88%d8%b4%d9%88%d9%86-%d8%b3%d9%86.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۷ خرداد ۱۴۰۳",
+    "related": false
+  },
+  {
+    "id": 34975,
+    "title": "صدیار وظیفه «ائل‌اوغلو»نون ادبی فعالیتینه اؤتری بیر باخیش",
+    "url": "https://ishiq.net/məqalə/34975/صدیار-وظيفه-ائلاوغلونون-ادبي-فعال.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "قنداب علی‌یئوا",
+    "date": "پنجشنبه ۱۳ اردیبهشت ۱۴۰۳",
+    "related": true
   },
   {
     "id": 34315,
@@ -93,15 +159,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/34315/%d8%a8%db%8c%d8%b2%db%8c%d9%85%da%a9%db%8c%d9%84%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
-  },
-  {
-    "id": 841,
-    "title": "خزانلار سسله‌نیر (اوستاد حبیب ساهرین «خزانلار» شعری‌نین تحلیلی)",
-    "url": "https://ishiq.net/m%c9%99qal%c9%99/841/%d8%ae%d8%b2%d8%a7%d9%86%d9%84%d8%a7%d8%b1-%d8%b3%d8%b3%d9%84%d9%87%e2%80%8c%d9%86%d9%8a%d8%b1-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
-    "category": "literary",
-    "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "پنجشنبه ۱۹ بهمن ۱۴۰۲",
+    "related": false
   },
   {
     "id": 33692,
@@ -109,7 +170,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/33692/%db%8c%d8%a6%d8%b1-%d8%a8%d8%a7%d8%ba%db%8c%d8%b1%db%8c%d8%b1-%da%af%d8%a4%db%8c-%d8%a8%d8%a7%d8%ba%db%8c%d8%b1%db%8c%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۲۲ مهر ۱۴۰۲",
+    "related": false
+  },
+  {
+    "id": 33511,
+    "title": "«ناصر داوران»لا دانیشیق",
+    "url": "https://ishiq.net/danisiq/33511/ناصر-داورانلا-دانیشیق.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "کریم قربانزاده",
+    "date": "یکشنبه ۱۹ شهریور ۱۴۰۲",
+    "related": true
   },
   {
     "id": 33480,
@@ -117,7 +192,43 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/33480/%d8%af%d9%88%d9%86%db%8c%d8%a7-%d8%b4%d8%a7%d8%b9%d8%b1%db%8c-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%88%d9%87%d8%a7%d8%a8-%d8%a7%d9%84%d8%a8%db%8c%d8%a7%d8%aa%db%8c.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۱۴ شهریور ۱۴۰۲",
+    "related": false
+  },
+  {
+    "id": 33462,
+    "title": "«ایشیق» ۱۲ یاشینا دولدو",
+    "url": "https://ishiq.net/xəbər/33462/ایشیق-12-یاشینا-دولدو.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۱۱ شهریور ۱۴۰۲",
+    "related": true
+  },
+  {
+    "id": 33375,
+    "title": "کؤچن یاز… (حسن ایلدیریمین عزیز خاطیره‌سینه)",
+    "url": "https://ishiq.net/yaddast/33375/کؤچن-یاز-حسن-ایلدیریمین-عزیز-خاطیره.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "علی جوادپور",
+    "date": "دوشنبه ۳۰ مرداد ۱۴۰۲",
+    "related": true
+  },
+  {
+    "id": 33260,
+    "title": "منیم بیر سورغوما «ائلدار موغانلی‌»نین جاوابی",
+    "url": "https://ishiq.net/danisiq/33260/منیم-بیر-سورغوما-ائلدار-موغانلینی.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "همت شهبازی",
+    "date": "چهارشنبه ۴ مرداد ۱۴۰۲",
+    "related": true
   },
   {
     "id": 33152,
@@ -125,7 +236,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/33152/%d8%af%d8%a7%d9%84%d8%ba%d8%a7%d9%84%d8%a7%d8%b1-%d9%85%d8%b5%d8%b1%d8%a7%d8%b9%d9%84%d8%a7%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۵ تیر ۱۴۰۲",
+    "related": false
   },
   {
     "id": 33071,
@@ -133,7 +247,43 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/33071/%d8%a7%d9%88%d9%86%d9%84%d8%a7%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۱۷ خرداد ۱۴۰۲",
+    "related": false
+  },
+  {
+    "id": 32991,
+    "title": "اوستاد سؤنمز؛ آچیل سحر ترانه‌سی‌نین شاعری",
+    "url": "https://ishiq.net/danisiq/32991/اوستاد-سؤنمز؛-آچیل-سحر-ترانهسینین.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ائلدار محمدزاده صدیق",
+    "date": "جمعه ۲۲ اردیبهشت ۱۴۰۲",
+    "related": true
+  },
+  {
+    "id": 32983,
+    "title": "اوستاد سؤنمز؛ سحرین جارچیسی",
+    "url": "https://ishiq.net/danisiq/32983/اوستاد-سؤنمز؛-سحرین-جارچیسی.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "حسین ریاضی",
+    "date": "چهارشنبه ۲۰ اردیبهشت ۱۴۰۲",
+    "related": true
+  },
+  {
+    "id": 32972,
+    "title": "اوستاد سؤنمز؛ انجومنیمیزین قوجامان آغ‌ساققالی",
+    "url": "https://ishiq.net/danisiq/32972/اوستاد-سؤنمز؛-انجومنیمیزین-قوجامان-آ.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "اکبر صالحی (قاداش)",
+    "date": "یکشنبه ۱۷ اردیبهشت ۱۴۰۲",
+    "related": true
   },
   {
     "id": 32895,
@@ -141,7 +291,43 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/32895/%da%af%d9%84.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۹ اردیبهشت ۱۴۰۲",
+    "related": false
+  },
+  {
+    "id": 32591,
+    "title": "«حسن ایلدیریم»؛ زحمتکش ادبیاتچی، یورولماز تدقیقاتچی و ایناملی بیر یارادیجی شاعر",
+    "url": "https://ishiq.net/danisiq/32591/حسن-ایلدیریم؛-زحمتکش-ادبیاتچی،-یور.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ائلدار موغانلی",
+    "date": "چهارشنبه ۳ اسفند ۱۴۰۱",
+    "related": true
+  },
+  {
+    "id": 32583,
+    "title": "بیز گلدی گئدریک سن یاشا دونیا! دوکتور حسن ریاضی(ایلدیریم)ین خاطره‌سینه",
+    "url": "https://ishiq.net/yaddast/32583/بیز-گلدی-گئدریک-سن-یاشا-دونیا-دوقتور-حس.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ائلیار پولاد",
+    "date": "سه‌شنبه ۲ اسفند ۱۴۰۱",
+    "related": true
+  },
+  {
+    "id": 32542,
+    "title": "دوکتور حسن ریاضی (ایلدیریم)ین مزاری باشیندا آنیم مراسیمی کئچیریلدی",
+    "url": "https://ishiq.net/xəbər/32542/دوکتور-حسن-ریاضی-ایلدیریمین-مزاری-باش.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۲۹ بهمن ۱۴۰۱",
+    "related": true
   },
   {
     "id": 31366,
@@ -149,7 +335,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/31366/%da%af%d9%88%d9%86%d9%87-%d8%a8%d8%a7%d8%ae%d8%a7%d9%86.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "جمعه ۲۹ مهر ۱۴۰۱",
+    "related": false
   },
   {
     "id": 31195,
@@ -157,7 +346,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/31195/%db%8c%d9%88%d9%84-%da%af%d8%a4%d8%b2%d9%84%d9%87%db%8c%db%8c%d8%b1-%d8%a2%d9%86%d8%a7%d9%84%d8%a7%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "پنجشنبه ۱۰ شهریور ۱۴۰۱",
+    "related": false
   },
   {
     "id": 31119,
@@ -165,7 +357,54 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/kitab/31119/%d8%ae%d8%a7%d8%b7%db%8c%d8%b1%d9%87-%d8%af%d9%81%d8%aa%d8%b1%db%8c.html",
     "category": "book",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۳۰ مرداد ۱۴۰۱",
+    "related": false
+  },
+  {
+    "id": 31085,
+    "title": "دوکتور حسن ریاضی(ایلدیریم)ین ایتگیسی‌نین ایل دؤنومو مناسبتی‌له تدبیر کئچیریلدی",
+    "url": "https://ishiq.net/xəbər/31085/دوکتور-حسن-ریاضیایلدیریمین-ایتگیسی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۳۰ مرداد ۱۴۰۱",
+    "related": true
+  },
+  {
+    "id": 31076,
+    "title": "«حسن ایلدیریم»ین ایتگیسیندن بیر ایل کئچدی",
+    "url": "https://ishiq.net/xəbər/31076/حسن-ایلدیریمین-ایتگیسیندن-بیر-ایل-ک.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۸ مرداد ۱۴۰۱",
+    "related": true
+  },
+  {
+    "id": 31016,
+    "title": "خوش گلیبدیر حبیب‌آقا!",
+    "url": "https://ishiq.net/yaddast/31016/خوش-گلیبدیر-حبیبآقا-60-ایلدن-سونرا-معل.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۱ مرداد ۱۴۰۱",
+    "related": true
+  },
+  {
+    "id": 30940,
+    "title": "ائلدار موغانلی پوئزیاسیندا سوسیال- سیاسی موتیو‌لر",
+    "url": "https://ishiq.net/məqalə/30940/ائلدار-موغانلی-پوئزیاسیندا-سوسیال-سی.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "قنداب علی‌یئوا",
+    "date": "شنبه ۱۸ تیر ۱۴۰۱",
+    "related": true
   },
   {
     "id": 30833,
@@ -173,7 +412,54 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/30833/%d9%87%d8%b1-%d8%b3%d8%ad%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۲۴ خرداد ۱۴۰۱",
+    "related": false
+  },
+  {
+    "id": 30177,
+    "title": "بیز گلدی گئدریک سن یاشا دونیا!",
+    "url": "https://ishiq.net/yaddast/30177/بیز-گلدی-گئدریک-سن-یاشا-دونیا.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ائلیار پولاد",
+    "date": "شنبه ۹ بهمن ۱۴۰۰",
+    "related": true
+  },
+  {
+    "id": 30169,
+    "title": "سرو آغاجی‌‌نین سئوگیسی",
+    "url": "https://ishiq.net/yaddast/30169/سرو-آغاجی‌‌نین-سئوگیسی.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "روشن نوروزی",
+    "date": "سه‌شنبه ۵ بهمن ۱۴۰۰",
+    "related": true
+  },
+  {
+    "id": 30160,
+    "title": "«قیزیلی شفق‌لر شاعری» خاطیرلاندی",
+    "url": "https://ishiq.net/xəbər/30160/قیزیلی-شفق‌لر-شاعری-خاطیرلاندی.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۵ بهمن ۱۴۰۰",
+    "related": true
+  },
+  {
+    "id": 30118,
+    "title": "«ائلدار موغانلی»نین ۶۰ یاشی موناسیبتیله کیتاب یاییلدی",
+    "url": "https://ishiq.net/xəbər/30118/ائلدار-موغانلینین-60-یاشی-موناسیبتیل.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۱۰ دی ۱۴۰۰",
+    "related": true
   },
   {
     "id": 29998,
@@ -181,7 +467,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/29998/%da%86%d8%a4%d8%b1%d9%87%e2%80%8c%da%a9-%d9%82%d8%a7%da%86%db%8c%d8%b1%d8%8c-%d8%a8%db%8c%d8%b2-%d9%82%d8%a7%da%86%db%8c%d8%b1%db%8c%d9%82.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۶ آذر ۱۴۰۰",
+    "related": false
   },
   {
     "id": 29712,
@@ -189,7 +478,76 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/x%c9%99b%c9%99r/29712/%d8%ad%d8%b3%d9%86-%d8%b1%db%8c%d8%a7%d8%b6%db%8c-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85%d8%af%d8%a7%d9%86-%d8%a7%db%8c%da%a9%db%8c-%d8%b4%d8%b9%d8%b1-%d8%aa%d9%88%d9%be%d9%84.html",
     "category": "news",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۳۱ شهریور ۱۴۰۰",
+    "related": false
+  },
+  {
+    "id": 29699,
+    "title": "«ادبیات سئونلر» گروهو طرفیندن اوچ الکترون کیتاب نشر ائدیله‌جک",
+    "url": "https://ishiq.net/xəbər/29699/ادبیات-سئونلر-گروهو-طرفیندن-اوچ-الک.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۲۸ شهریور ۱۴۰۰",
+    "related": true
+  },
+  {
+    "id": 29645,
+    "title": "عزیز «حسن ایلدیریم»ین عزیز خاطیره‌سینه",
+    "url": "https://ishiq.net/seir/29645/عزیز-حسن-ایلدیریمین-عزیز-خاطیره‌سی.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "حبیب فرشباف",
+    "date": "دوشنبه ۲۲ شهریور ۱۴۰۰",
+    "related": true
+  },
+  {
+    "id": 29628,
+    "title": "یولداشیم «حسن ایلدیریم»ین عزیز خاطیره‌سینه",
+    "url": "https://ishiq.net/seir/29628/یولداشیم-حسن-ایلدیریمین-عزیز-خاطیر.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "عاشیق حسن اسکندری",
+    "date": "دوشنبه ۲۲ شهریور ۱۴۰۰",
+    "related": true
+  },
+  {
+    "id": 29272,
+    "title": "اونودولماز شاعریمیز «حسن ایلدیریم»ین خاطیره‌سی عزیزلندی",
+    "url": "https://ishiq.net/xəbər/29272/اونودولماز-شاعریمیز-حسن-ایلدیریمی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۶ شهریور ۱۴۰۰",
+    "related": true
+  },
+  {
+    "id": 29233,
+    "title": "آذربایجان ادبیاتی‌نین ایلدیریمی سوسدو",
+    "url": "https://ishiq.net/xəbər/29233/آذربایجان-ادبیاتی‌نین-ایلدیریمی-سوس.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۲۸ مرداد ۱۴۰۰",
+    "related": true
+  },
+  {
+    "id": 29221,
+    "title": "حسن ریاضی (ایلدیریم) حیاتلا ابدی‌لیک وداعلاشدی",
+    "url": "https://ishiq.net/xəbər/29221/باشین-ساغ-اولسون-آذربایجان-4.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۲۸ مرداد ۱۴۰۰",
+    "related": true
   },
   {
     "id": 29153,
@@ -197,7 +555,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/29153/%d8%b3%d9%86%db%8c%d9%86%d9%84%d9%87-%da%af%d8%a4%d8%b2%d9%84%d9%84%d8%b4%db%8c%d8%b1%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۳۰ تیر ۱۴۰۰",
+    "related": false
   },
   {
     "id": 26327,
@@ -205,7 +566,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/26327/%d8%b3%d9%86%d8%8c-%d9%85%d9%86%db%8c%d9%85-%d8%a7%db%8c%da%86%db%8c%d9%85%d8%af%d9%87-%d8%ad%d8%b3%d9%86-%d8%b1%db%8c%d8%a7%d8%b6%db%8c%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۲۰ اردیبهشت ۱۴۰۰",
+    "related": false
   },
   {
     "id": 26195,
@@ -213,7 +577,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/26195/%d8%b3%db%8c%d8%b1%d9%84%db%8c-%d8%b3%d9%88%d8%b1%d8%a7%d9%82%d9%84%db%8c-%db%8c%d9%88%d9%84%e2%80%8c%d9%84%d8%a7%d8%b1%d8%af%d8%a7-%d8%ad%d8%b3%d9%86-%d8%b1%db%8c%d8%a7%d8%b6%db%8c%d8%a7%db%8c.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۳۱ فروردین ۱۴۰۰",
+    "related": false
+  },
+  {
+    "id": 25993,
+    "title": "شماره‌ی جدید فصلنامه‌ی ترکی-فارسی «آذری» ویژه‌ی «فرهاد فخرالدینی» منتشر شد",
+    "url": "https://ishiq.net/xəbər/25993/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ-9.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۱۸ اسفند ۱۳۹۹",
+    "related": true
   },
   {
     "id": 25953,
@@ -221,7 +599,230 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/25953/%d8%a7%db%8c%da%a9%db%8c-%d8%b4%d8%b9%d8%b1-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۱۲ اسفند ۱۳۹۹",
+    "related": false
+  },
+  {
+    "id": 25092,
+    "title": "شماره‌ی جدید فصلنامه‌ی ترکی-فارسی «آذری» ویژه‌ی «غلامحسین فرنود» منتشر شد",
+    "url": "https://ishiq.net/xəbər/25092/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ-8.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱۳ شهریور ۱۳۹۹",
+    "related": true
+  },
+  {
+    "id": 23287,
+    "title": "فصلنامه‌ی آذری ویژه‌ی «شهریار» منتشر شد",
+    "url": "https://ishiq.net/xəbər/23287/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ-7.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۶ بهمن ۱۳۹۸",
+    "related": true
+  },
+  {
+    "id": 22850,
+    "title": "شماره‌ی جدید فصلنامه‌ی ترکی-فارسی «آذری» ویژه‌ی «تقی رفعت» منتشر شد",
+    "url": "https://ishiq.net/xəbər/22850/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ-6.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۵ آبان ۱۳۹۸",
+    "related": true
+  },
+  {
+    "id": 22561,
+    "title": "شماره‌ی جدید فصلنامه‌ی ترکی-فارسی «آذری» ویژه‌ی «کیومرث کیاست» منتشر شد",
+    "url": "https://ishiq.net/xəbər/22561/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ-5.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۵ مرداد ۱۳۹۸",
+    "related": true
+  },
+  {
+    "id": 22332,
+    "title": "شماره‌ی جدید فصلنامه‌ی ترکی-فارسی «آذری» ویژه‌ی «محمدعلی تربیت» منتشر شد",
+    "url": "https://ishiq.net/xəbər/22332/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ-4.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۱ اردیبهشت ۱۳۹۸",
+    "related": true
+  },
+  {
+    "id": 22111,
+    "title": "شماره‌ی جدید فصلنامه‌ی ترکی-فارسی «آذری» ویژه‌ی «غلامحسین ساعدی» منتشر شد",
+    "url": "https://ishiq.net/xəbər/22111/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ-3.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۸ دی ۱۳۹۷",
+    "related": true
+  },
+  {
+    "id": 21829,
+    "title": "شماره‌ی جدید فصلنامه‌ی ترکی-فارسی «آذری» منتشر شد",
+    "url": "https://ishiq.net/xəbər/21829/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ-2.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۵ مهر ۱۳۹۷",
+    "related": true
+  },
+  {
+    "id": 21706,
+    "title": "ادبی تنقید و آذربایجاندا ادبی تنقیدین ایندیکی دورومو/ حسن ایلدیریم – همت شهبازی",
+    "url": "https://ishiq.net/danisiq/21706/ادبی-تنقید-و-آذربایجاندا-ادبی-تنقیدین.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱۵ شهریور ۱۳۹۷",
+    "related": true
+  },
+  {
+    "id": 21457,
+    "title": "شماره‌ی جدید فصلنامه‌ی ترکی-فارسی «آذری» ویژه‌ی «سؤنمز» منتشر شد",
+    "url": "https://ishiq.net/xəbər/21457/شماره‌ی-جدید-فصلنامه‌ی-ترکی-فارسی-آ.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۵ تیر ۱۳۹۷",
+    "related": true
+  },
+  {
+    "id": 21286,
+    "title": "«آذربایجانین چاغداش شاعیرلری» کیتابی نشر ائدیلدی",
+    "url": "https://ishiq.net/xəbər/21286/آذربایجانین-چاغداش-شاعیرلری-کیتاب.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۴ خرداد ۱۳۹۷",
+    "related": true
+  },
+  {
+    "id": 21015,
+    "title": "شماره‌ی جدید فصلنامه بین‌المللی ترکی-فارسی «آذری» ویژه‌ی «رضا سیدحسینی» منتشر شد",
+    "url": "https://ishiq.net/xəbər/21015/شماره‌ی-جدید-فصلنامه-بین‌المللی-ترک-2.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۲۷ اسفند ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 20755,
+    "title": "آنا دیلیمیز/ حسن ریاضی (ایلدیریم)",
+    "url": "https://ishiq.net/məqalə/20755/آنا-دیلیمیز-حسن-ریاضی-ایلدیریم.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۳ اسفند ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 20718,
+    "title": "آنا دیلی (۹ جیلد درسلیک) آذربایجان تورکجه‌سی‌نین گرامری یاییلدی",
+    "url": "https://ishiq.net/xəbər/20718/آنا-دیلی-۹-جیلد-درسلیک-آذربایجان-تورکج.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۱ اسفند ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 20581,
+    "title": "برای گردش در «قره‌داغ» با من همسفر شوید/ مهدی پناهی",
+    "url": "https://ishiq.net/yaddast/20581/برای-گردش-در-قره‌داغ-با-من-همسفر-شوی.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۱۱ بهمن ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 20568,
+    "title": "آجی چای قوناقلیغی / یاشماق",
+    "url": "https://ishiq.net/xəbər/20568/آجی-چای-قوناقلیغی-یاشماق.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۸ بهمن ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 20522,
+    "title": "شماره‌ی جدید مجله ترکی-فارسی «آذری» ویژه‌ی «میرزا حسن رشدیه» منتشر شد",
+    "url": "https://ishiq.net/xəbər/20522/شماره‌ی-جدید-فصلنامه-بین‌المللی-ترک.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۹ دی ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 20265,
+    "title": "اوستاد «مفتون امینی»نین تورکجه شعرلری یاییلاجاقدیر",
+    "url": "https://ishiq.net/xəbər/20265/اوستاد-مفتون-امینینین-تورکجه-شعرلر.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۴ آذر ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 19960,
+    "title": "از استاد «ابراهیم دارابی» تجلیل شد",
+    "url": "https://ishiq.net/xəbər/19960/از-استاد-ابراهیم-دارابی-تجلیل-شد.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۴ آذر ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 19792,
+    "title": "تبریک به صاحب امتیاز و مدیر مسئول جدید «فصلنامه آذری»",
+    "url": "https://ishiq.net/xəbər/19792/تبریک-به-صاحب-امتیاز-و-مدیر-مسئول-جدید.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱۸ آبان ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 19761,
+    "title": "شماره‌ی جدید مجله «آذری» ویژه‌ی «فریبا وفی» منتشر شد",
+    "url": "https://ishiq.net/xəbər/19761/شماره‌ی-جدید-مجله-آذری-ویژه‌ی-فری.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۱۷ آبان ۱۳۹۶",
+    "related": true
   },
   {
     "id": 19670,
@@ -229,7 +830,32 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/hekay%c9%99/19670/%da%a9%d8%a6%da%86%d9%87%e2%80%8c%d8%af%d9%86-%d8%a7%d8%a6%d9%88%d8%ac%db%8c%da%a9-%d8%b9%d9%84%db%8c-%d8%a7%d8%b4%d8%b1%d9%81-%d8%af%d8%b1%d9%88%db%8c%d8%b4%db%8c%d8%a7%d9%86-%da%86%d8%a6%d9%88.html",
     "category": "story",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "جمعه ۵ آبان ۱۳۹۶",
+    "related": false
+  },
+  {
+    "id": 19590,
+    "title": "آدسیز شعر… / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/19590/آدسیز-شعر-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۸ مهر ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 18792,
+    "title": "شماره‌ی جدید مجله «آذری» ویژه‌ی «احمد پوری» منتشر شد",
+    "url": "https://ishiq.net/xəbər/18792/شماره‌ی-جدید-مجله-آذری-ویژه‌ی-احم.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۶ تیر ۱۳۹۶",
+    "related": true
   },
   {
     "id": 18757,
@@ -237,7 +863,912 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/yaddast/18757/%d9%86%d8%a7%d8%b8%db%8c%d9%85-%d8%ad%da%a9%d9%85%d8%aa-%d8%a7%d9%88%da%86%d9%88%d9%86-%d8%a7%db%8c%da%a9%db%8c-%db%8c%d8%a7%d8%b2%db%8c-%da%86%d8%a6%d9%88%db%8c%d8%b1%d9%86-%d8%ad%d8%b3%d9%86.html",
     "category": "other",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۲۳ خرداد ۱۳۹۶",
+    "related": false
+  },
+  {
+    "id": 18399,
+    "title": "مراسم تشییع پیکر زنده یاد نقی سیف جمالی بازیگر پیشکسوت سینما، تئاتر و تلویزیون(به همراه گزارش تصویری)/ علیرضا سعیدی",
+    "url": "https://ishiq.net/xəbər/18399/مراسم-تشییع-پیکر-زنده-یاد-نقی-سیف-جمالی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۷ اردیبهشت ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 18380,
+    "title": "«آذربایجان چاغداش شعر آنتولوژیسی»‌نین اوچونجو جیلدی یاییلدی",
+    "url": "https://ishiq.net/xəbər/18380/آذربایجان-چاغداش-شعر-آنتولوژیسی‌ن.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۶ اردیبهشت ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 18349,
+    "title": "گزارش تصویری کنسرت گروه موسیقی «دالغا» در تهران / اتابک سپهری",
+    "url": "https://ishiq.net/xəbər/18349/گزارش-تصویری-کنسرت-گروه-موسیقی-دالغا.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۵ اردیبهشت ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 18134,
+    "title": "«ایشیق» سایتی‌نین چوخ اوخونان اثرلری (۱۳۹۵)",
+    "url": "https://ishiq.net/xəbər/18134/ایشیق-سایتی‌نین-چوخ-اوخونان-اثرلری-2.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۵ فروردین ۱۳۹۶",
+    "related": true
+  },
+  {
+    "id": 18042,
+    "title": "شماره‌ی جدید مجله «آذری» ویژه‌ی «یحیی آرین‌پور» منتشر شد",
+    "url": "https://ishiq.net/xəbər/18042/شماره‌ی-جدید-مجله-آذری-ویژه‌ی-یحی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۲۵ اسفند ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 17501,
+    "title": "«آذربایجان چاغداش شعر آنتولوژیسی» یاییلدی",
+    "url": "https://ishiq.net/xəbər/17501/آذربایجان-چاغداش-شعر-آنتولوژیسی-یا.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۱۲ بهمن ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 17188,
+    "title": "هله‌دیر کی…/ حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/17188/هله‌دیر-کی-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۹ دی ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 17039,
+    "title": "شماره‌ی جدید مجله «آذری» ویژه‌ی «رحیم رئیس‌نیا» منتشر شد",
+    "url": "https://ishiq.net/xəbər/17039/شماره‌ی-جدید-مجله-آذری-ویژه‌ی-رحی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۲۰ آذر ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 16176,
+    "title": "شماره‌ جدید مجله «آذری» ویژه‌ «ابراهیم دارابی» منتشر شد",
+    "url": "https://ishiq.net/xəbər/16176/شماره‌ی-جدید-مجله-آذری-ویژه‌ی-ابر.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۱۵ مرداد ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 16162,
+    "title": "حسن ریاضی«ایلدیریم»لا دانیشیق؛ (سونونجو بؤلوم)",
+    "url": "https://ishiq.net/danisiq/16162/حسن-ریاضیایلدیریملا-دانیشیق؛-سونو.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱۴ مرداد ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 15900,
+    "title": "حسن ریاضی«ایلدیریم»لا دانیشیق؛ (ایکینجی بؤلوم)",
+    "url": "https://ishiq.net/danisiq/15900/حسن-ریاضیایلدیریملا-دانیشیق؛-ایکی.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۲۹ تیر ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 15755,
+    "title": "حسن ریاضی«ایلدیریم»لا دانیشیق؛ (بیرینجی بؤلوم)",
+    "url": "https://ishiq.net/danisiq/15755/حسن-ریاضیایلدیریملا-دانیشیق؛-بیری.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱۰ تیر ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 15714,
+    "title": "«تورک اوغلو» ابدی‌لیک سوسدو. شرفلی خاطیره‌سینه عشق اولسون!(بیانیه‌لر، خبرلر و شکیل‌لر)",
+    "url": "https://ishiq.net/xəbər/15714/تورک-اوغلو-ابدی‌لیک-سوسدو-شرفلی-خا.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۵ تیر ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 15509,
+    "title": "۹۰ سالگی استاد «مفتون امینی» گرامی داشته شد (همراه با تصاویر)",
+    "url": "https://ishiq.net/xəbər/15509/۹۰-سالگی-استاد-مفتون-امینی-گرامی-داش.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۷ خرداد ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 15467,
+    "title": "«هاشیم ترلان» میللی- مبارز شاعریمیز",
+    "url": "https://ishiq.net/məqalə/15467/هاشیم-ترلانین-حیات-سالنامهسی-ائل.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ائلدار موغانلی",
+    "date": "چهارشنبه ۲۳ آبان ۱۴۰۳",
+    "related": true
+  },
+  {
+    "id": 15355,
+    "title": "«مدرنیزمین چاغداشلیغی» باشلیقلی کیتاب یاییملاندی",
+    "url": "https://ishiq.net/xəbər/15355/مدرنیزمین-چاغداشلیغی-باشلیقلی-کیت.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۱۲ اردیبهشت ۱۳۹۵",
+    "related": true
+  },
+  {
+    "id": 14350,
+    "title": "گونه باخان / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/14350/گونه-باخان-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۱۳ دی ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 14284,
+    "title": "سیاره‌ی ما ‌‌‌از نمای نزدیک، از نمای دور!/ حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/14284/سیاره‌ی-ما-‌‌‌از-نمای-نزدیک،-از-نمای.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱۰ دی ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 14270,
+    "title": "تهراندا یاشایان آذربایجان شاعرلری چیخیش ائتدیلر",
+    "url": "https://ishiq.net/xəbər/14270/تهراندا-یاشایان-آذربایجان-شاعرلری-چی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۹ دی ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 13255,
+    "title": "دیرچه‌لیش / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/13255/دیرچه‌لیش-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۳۰ شهریور ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 12836,
+    "title": "یالقیزلیق / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/12836/یالقیزلیق-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۱۹ مرداد ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 12760,
+    "title": "شماره جدید مجله «آذری» ویژه‌ی «پروفسور محسن هشترودی» منتشر شد",
+    "url": "https://ishiq.net/xəbər/12760/شماره-جدید-مجله-آذری-ائل-دیلی-و-ادبیات-2.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۹ مرداد ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 12424,
+    "title": "میانانین سئویملی شاعری «ارشد نظری(توغای)» عزیزلندی",
+    "url": "https://ishiq.net/xəbər/12424/میانانین-سئویملی-شاعری-ارشد-نظریتوغ.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۲۴ خرداد ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 12362,
+    "title": "احمد شایا (آلاو)؛ آذربایجان مفتونو و اینسانلیق وورغونو / ائلدار موغانلی",
+    "url": "https://ishiq.net/məqalə/12362/احمد-شایا-آلاو؛-آذربایجان-مفتونو-و-این.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۲۳ خرداد ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 12323,
+    "title": "مقایسه‌ی تطبیقی ترجمه‌های فارسی «دومانلی تبریز»(بخش دوم) / حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/12323/مقایسه‌ی-تطبیقی-ترجمه‌های-فارسی-دو-2.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۱۰ خرداد ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 12293,
+    "title": "مقایسه‌ی تطبیقی ترجمه‌های فارسی «دومانلی تبریز»(بخش یکم) / حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/12293/مقایسه‌ی-تطبیقی-ترجمه‌های-فارسی-دو.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۱ خرداد ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 12181,
+    "title": "او گوندن، منیم یولوم وارلیغا آچیلدی / دوکتور مرتضی مجدفر",
+    "url": "https://ishiq.net/yaddast/12181/او-گوندن،-منیم-یولوم-وارلیغا-آچیلدی-دک.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "مرتضی مجدفر",
+    "date": "شنبه ۱۹ اردیبهشت ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 12137,
+    "title": "امکداشیمیز «ع. آغ گونئیلی»یه باش ساغلیغی",
+    "url": "https://ishiq.net/xəbər/12137/امکداشیمیز-ع-آغ-گونئیلییه-باش-ساغلی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۱۶ اردیبهشت ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 11973,
+    "title": "به مناسبت انتشار دوره‌ی جدید فصلنامه بین‌المللی «آذری» قسمت دوم: در چیستی «آن» / حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/11973/به-مناسبت-انتشار-دوره‌ی-جدید-فصلنامه-2.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۱ فروردین ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 11970,
+    "title": "به مناسبت انتشار دوره‌ی جدید فصلنامه بین‌المللی «آذری» قسمت یکم: به جستجوی «آن»/ حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/11970/به-مناسبت-انتشار-دوره‌ی-جدید-فصلنامه.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۱ فروردین ۱۳۹۴",
+    "related": true
+  },
+  {
+    "id": 11518,
+    "title": "سورون آرخامجا / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/11518/سورون-آرخامجا-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۴ اسفند ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 11484,
+    "title": "دونیا آنا دیلی گونونده “آیریلیق” کونسرتی ۳۰۰۰ نفری بیر یئره توپلادی",
+    "url": "https://ishiq.net/xəbər/11484/دونیا-آنا-دیلی-گونونده-آیریلیق-کونسر.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۴ اسفند ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 11481,
+    "title": "زیرنگ آدام / حبیب فرشباف",
+    "url": "https://ishiq.net/hekayə/11481/زیرنگ-آدام-حبیب-فرشباف-بیرحئکایه-و-بی.html",
+    "category": "story",
+    "month": "",
+    "source": "ishiq",
+    "author": "حبیب فرشباف",
+    "date": "یکشنبه ۳ اسفند ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 11447,
+    "title": "شماره جدید مجله “آذری- ائل دیلی و ادبیاتی” ویژه‌ی استاد “حبیب ساهر” منتشر شد",
+    "url": "https://ishiq.net/xəbər/11447/شماره-جدید-مجله-آذری-ائل-دیلی-و-ادبیا-2.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۱ اسفند ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 11278,
+    "title": "مراسم یادبود استاد مظفر درفشی برگزار شد",
+    "url": "https://ishiq.net/xəbər/11278/مراسم-یادبود-استاد-مظفر-درفشی-برگزار-ش.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۲۰ بهمن ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 11266,
+    "title": "اوستاد مظفر درفشی‌نین جنازه‌سی تورپاغا تاپشیریلدی",
+    "url": "https://ishiq.net/xəbər/11266/اوستاد-مظفر-درفشی‌نین-جنازه‌سی-تورپ.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۱۸ بهمن ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 11238,
+    "title": "آردیجیل مبارزه شاعری؛ مظفر درفشی(حیاتی و یارادیجیلیغی) / ائلدار موغانلی",
+    "url": "https://ishiq.net/məqalə/11238/آردیجیل-مبارزه-شاعری؛-مظفر-درفشیحیات.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۱۷ بهمن ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 11150,
+    "title": "سرایه‌های مفتون؛ صدیقترین آیینه‌ی صدا‌های انسانی- بخش پایانی: ادامه‌ی تحلیل اشعار / حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/11150/سرایه‌های-مفتون؛-صدیقترین-آیینه‌ی-ص-4.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۶ دی ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 11114,
+    "title": "چیچکلرده اویویان گونلر / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/11114/چیچکلرده-اویویان-گونلر-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۲۲ دی ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10944,
+    "title": "خاطیره‌لی شکیل: کرج ادبی انجومنی ۱۳۶۴(۱۹۸۵)",
+    "url": "https://ishiq.net/sənəd/10944/خاطیره‌لی-شکیل-کرج-ادبی-انجومنی-۱۳۶۴.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۲۷ آذر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10922,
+    "title": "سرایه‌های مفتون؛ صدیقترین آیینه‌ی صدا‌های انسانی- بخش چهارم: ادامه‌ی تحلیل اشعار / حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/10922/سرایه‌های-مفتون؛-صدیقترین-آیینه‌ی-ص-3.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۲۵ آذر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10853,
+    "title": "کنسرت گروه موسیقی دالغا در تهران",
+    "url": "https://ishiq.net/xəbər/10853/کنسرت-گروه-موسیقی-دالغا-در-تهران.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۲۳ بهمن ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10850,
+    "title": "سرایه‌های مفتون؛ صدیقترین آیینه‌ی صدا‌های انسانی- بخش سوم: ادامه‌ی تحلیل اشعار / حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/10850/سرایه‌های-مفتون؛-صدیقترین-آیینه‌ی-ص-2.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۱۴ آذر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10667,
+    "title": "اوستاد هاشیم ترلانین آنیم مراسیمی کئچیریلدی",
+    "url": "https://ishiq.net/xəbər/10667/اوستاد-هاشیم-ترلانین-آنیم-مراسیمی-کئچ.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۳۰ آبان ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10661,
+    "title": "سرایه‌های مفتون؛ صدیقترین آیینه‌ی صدا‌های انسانی- بخش دوم: تحلیل اشعار / حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/10661/سرایه‌های-مفتون؛-صدیقترین-آیینه‌ی-ص.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۲۹ آبان ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10632,
+    "title": "“هاشم ترلان” تورپاغا تاپشیریلدی (گزارش)",
+    "url": "https://ishiq.net/xəbər/10632/هاشم-ترلان-تورپاغا-تاپشیریلدی-گزارش.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۲۶ آبان ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10535,
+    "title": "خاطیره‌لی شکیل: آغ‌ساققال اوجاغیندا- تهران- ۱۳۸۹",
+    "url": "https://ishiq.net/sənəd/10535/خاطیره‌لی-شکیل-آغ‌ساققال-اوجاغیندا.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱۵ آبان ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10427,
+    "title": "سرایه‌های مفتون؛ صدیقترین آیینه‌ی صدا‌های انسانی- بخش یکم: زندگی و آثار / حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/10427/سرايه‌های-مفتون؛-صديقترين-آيينه‌ي-ص.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۵ مهر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10401,
+    "title": "شماره جدید مجله “آذری- ائل دیلی و ادبیاتی” ویژه‌ی “جبار باغچه‌بان” منتشر شد",
+    "url": "https://ishiq.net/xəbər/10401/شماره-جدید-مجله-آذری-ائل-دیلی-و-ادبیا.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۵ مهر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10367,
+    "title": "جلوه‌هائی از منش و بینش استاد فریدون صلاحی / حسن ایلدیریم",
+    "url": "https://ishiq.net/məqalə/10367/جلوه‌هائی-از-منش-و-بینش-استاد-فریدون-ص.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۲۱ مهر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10333,
+    "title": "حبیب فرشبافین شاه دؤورونده یازدیغی شعرلرینه باخیش/ حسن ایلدیریم",
+    "url": "https://ishiq.net/məqalə/10333/حبيب-فرشبافين-شاه-دؤورونده-يازديغي-شع.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱۷ مهر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10284,
+    "title": "کؤنلومه تبریز دوشدو / سلیمان روستم(۱۹۰۶-۱۹۸۹)",
+    "url": "https://ishiq.net/seir/10284/کؤنلومه-تبریز-دوشدو-سلیمان-روستم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۱۱ مهر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 10002,
+    "title": "توت آغاجی / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/10002/توت-آغاجی-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۱۵ شهریور ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 9823,
+    "title": "شماره جدید مجله “آذری- ائل دیلی و ادبیاتی” در ۳۴۴ صفحه منتشر شد",
+    "url": "https://ishiq.net/xəbər/9823/شماره-جدید-مجله-آذری-ائل-دیلی-و-ادبیات.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۳۰ مرداد ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 9817,
+    "title": "“آذری- ائل دیلی و ادبیاتی” درگیسی‌نین یئنی نومره‌سی ۳۴۴ صحیفه‌ده یاییلدی",
+    "url": "https://ishiq.net/xəbər/9817/آذری-ائل-دیلی-و-ادبیاتی-درگیسی‌نین-یئ.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۳۰ مرداد ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 9770,
+    "title": "بو نئجه اؤلمک‌دیر / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/9770/بو-نئجه-اؤلمک‌دير-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۴ مرداد ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 9478,
+    "title": "اوشوتمه‌لر ایچینده ایستکلریم – (محاربه‌یه قارشی شعرلر)",
+    "url": "https://ishiq.net/kitab/9478/%d8%a7%d9%88%d8%b4%d9%88%d8%aa%d9%85%d9%87%e2%80%8c%d9%84%d8%b1-%d8%a7%db%8c%da%86%db%8c%d9%86%d8%af%d9%87-%d8%a7%db%8c%d8%b3%d8%aa%da%a9%d9%84%d8%b1%db%8c%d9%85-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c.html",
+    "category": "book",
+    "month": "",
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۲۸ خرداد ۱۴۰۴",
+    "related": false
+  },
+  {
+    "id": 9403,
+    "title": "یئر باغیریر… گؤی باغیریر",
+    "url": "https://ishiq.net/seir/9403/%db%8c%d8%a6%d8%b1-%d8%a8%d8%a7%d8%ba%db%8c%d8%b1%db%8c%d8%b1-%da%af%d8%a4%db%8c-%d8%a8%d8%a7%d8%ba%db%8c%d8%b1%db%8c%d8%b1-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۲۶ خرداد ۱۴۰۴",
+    "related": false
+  },
+  {
+    "id": 9216,
+    "title": "خاطیره‌لی شکیل: شاعرلر گؤروشو- کرج- ۱۳۶۶",
+    "url": "https://ishiq.net/sənəd/9216/خاطیره‌لی-شکیل-شاعرلر-گؤروشو-کرج-1366.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۱۷ تیر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 9139,
+    "title": "“مجید امین مؤیدین” خاطیره‌ گئجه‌سی کئچیریلدی",
+    "url": "https://ishiq.net/xəbər/9139/مجید-امین-مؤیدین-خاطیره‌-گئجه‌سی-کئ.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۱۳ تیر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 9035,
+    "title": "چؤره‌ک قاچیر، بیز قاچیریق / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/9035/چؤره‌ک-قاچیر،-بیز-قاچیریق-حسن-ایلدیر.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۵ تیر ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 8754,
+    "title": "یالقیزلیق / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/8754/يالقيزليق-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۱۳ خرداد ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 8661,
+    "title": "اوستاد مجید امین مؤیدین جنازه‌سی تورپاغا تاپشیریلدی",
+    "url": "https://ishiq.net/xəbər/8661/اوستاد-مجید-امین-مؤیدین-جنازه‌سی-تورپ.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۸ خرداد ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 8658,
+    "title": "مراسم خاکسپاری جنازه استاد مجید امین مؤید برگزار شد",
+    "url": "https://ishiq.net/xəbər/8658/مراسم-خاکسپاری-جنازه-استاد-مجید-امین-م.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۸ خرداد ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 8633,
+    "title": "نیم نگاهی به زندگی و آثار مجید امین مؤید/ حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/8633/نیم-نگاهی-به-زندگی-و-آثار-مجید-امین-مؤی-2.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۶ خرداد ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 8544,
+    "title": "آذربایجان دیلی،آنادیلیم / حسن ایلدیریم",
+    "url": "https://ishiq.net/məqalə/8544/آذربایجان-دیلی،آنادیلیم-حسن-ایلدیری.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۱ خرداد ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 8234,
+    "title": "گل! / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/8234/گل-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۳ اردیبهشت ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 8101,
+    "title": "وبسایت “ایشیق” در آئینه‌ی آمار مخاطبین (سال ۱۳۹۲)",
+    "url": "https://ishiq.net/xəbər/8101/وبسایت-ایشیق-در-آئینه‌ي-آمار-مخاطبین.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۲۱ فروردین ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 7873,
+    "title": "فیکیرلردن فیکیرلره / حسن ایلدیریم",
+    "url": "https://ishiq.net/məqalə/7873/فیکیرلردن-فیکیرلره-حسن-ایلدیریم.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۲۲ اردیبهشت ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 7753,
+    "title": "نوآوری خلاقانه در موسیقی عاشیقی / حسن ریاضی",
+    "url": "https://ishiq.net/yaddast/7753/نوآوری-خلاقانه-در-موسیقی-عاشیقی-حسن-ری.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۲۷ بهمن ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 7649,
+    "title": "یانماق وار یانماق / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/7649/يانماق-وار-يانماق-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۵ بهمن ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 7406,
+    "title": "فصلنامه “آذری- ائل دیلی و ادبیاتی” دوباره منتشر می‌شود",
+    "url": "https://ishiq.net/xəbər/7406/فصلنامه-آذری-ائل-دیلی-و-ادبیاتی-دوبار.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۳ بهمن ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 7404,
+    "title": "“آذری- ائل دیلی و ادبیاتی” درگیسی یئنی‌دن یاییلاجاقدیر",
+    "url": "https://ishiq.net/xəbər/7404/آذری-ائل-دیلی-و-ادبیاتی-درگیسی-یئنی‌د.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۳ بهمن ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 7339,
+    "title": "بؤیوک تورک یازیچیسی “یاشار کمال”‎لا مصاحبه* /چئویرن: حسن ایلدیریم",
+    "url": "https://ishiq.net/danisiq/7339/بؤيوٍک-توٍرک-يازيچيسي-ياشار-کمال‎لا.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۱۲ اسفند ۱۳۹۳",
+    "related": true
+  },
+  {
+    "id": 7335,
+    "title": "او / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/7335/او-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۲۲ دی ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 7154,
+    "title": "اوستاد بهزاد بهزادی‌نین خاطیره‌لی شکیل‌لر آلبومی/ ائلدار موغانلی",
+    "url": "https://ishiq.net/sənəd/7154/اوستاد-بهزاد-بهزادی‌نین-خاطیره‌لی-ش.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۳ دی ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 7149,
+    "title": "سیمای معنوی پیر برنای ادبیات آذربایجان استاد بهزاد بهزادی* / حسن ریاضی(ایلدیریم)",
+    "url": "https://ishiq.net/məqalə/7149/سيماي-معنوي-پير-برناي-ادبيات-آذربايجا.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۲ دی ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 7140,
+    "title": "«بیر سئوگی – بیر عؤمور» / پاشا علی اوغلو*",
+    "url": "https://ishiq.net/yaddast/7140/بیر-سئوگی-بیر-عؤمور-پاشا-علی-اوغلو.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۵ دی ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 7104,
+    "title": "اوچوش / حسن ایلدیریم",
+    "url": "https://ishiq.net/seir/7104/اوچوش-حسن-ایلدیریم.html",
+    "category": "poem",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "سه‌شنبه ۲۶ آذر ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 7061,
+    "title": "“شاعرلر مجلسی”ندن یادگار ایکی قوجامان شاعریمیز (هاشیم ترلان و مظفر درفشی)/ ائلدار موغانلی",
+    "url": "https://ishiq.net/məqalə/7061/شاعرلر-مجلسیندن-یادگار-ایکی-قوجامان.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ائلدار موغانلی",
+    "date": "پنجشنبه ۲۱ آذر ۱۳۹۸",
+    "related": true
+  },
+  {
+    "id": 6842,
+    "title": "تسلیت به آقای غلامحسین فرنود",
+    "url": "https://ishiq.net/xəbər/6842/تسلیت-به-آقای-غلامحسین-فرنود.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۲۴ آبان ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 6691,
+    "title": "دوقتور “مرتضی مجدفر”ی ۵۰ یاشی موناسیبتیله تبریک ائدیریک",
+    "url": "https://ishiq.net/xəbər/6691/دوقتور-مرتضی-مجدفری-50-یاشی-موناسیبتیل.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۲۰ مهر ۱۳۹۲",
+    "related": true
   },
   {
     "id": 6650,
@@ -245,7 +1776,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/6650/%d8%a8%d8%a7%d8%b4%d9%88-%d9%86%d9%88%d9%86-%d9%87%d8%a7%db%8c%da%a9%d9%88%d9%84%d8%a7%d8%b1%db%8c-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۱۷ مهر ۱۳۹۲",
+    "related": false
+  },
+  {
+    "id": 6502,
+    "title": "تبریزین ادبی- مدنی فعال‌لاری, “عاشیق چنگیز مهدی‌پور”و عزیزله‌دیلر",
+    "url": "https://ishiq.net/xəbər/6502/تبریزین-ادبی-مدنی-فعال‌لاری-عاشیق-چن.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۱ مهر ۱۳۹۲",
+    "related": true
   },
   {
     "id": 6385,
@@ -253,7 +1798,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/6385/%d9%86%d9%8a%d9%85%d8%a7-%db%8c%d9%88%d8%b4%d9%8a%d8%ac%d8%9b-%d8%a8%d8%a4%db%8c%d9%88%da%a9-%d8%b4%d8%a7%d8%b9%d9%8a%d8%b1-%d9%88-%d9%85%d9%88%d8%aa%d9%81%da%a9%d9%91%d8%b1-%d8%ad%d8%b3%d9%86-%d8%a7.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۱۳ شهریور ۱۳۹۲",
+    "related": false
   },
   {
     "id": 6093,
@@ -261,7 +1809,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/6093/%d8%b4%db%8c%d8%b1%da%a9%d9%88-%d8%b4%d8%b9%d8%b1%db%8c%d9%86%db%8c-%d8%a7%d9%88%d8%ae%d9%88%d8%af%d9%88%d8%ba%d9%88%d9%86-%d8%a7%d9%88%da%86%d9%88%d9%86%d8%8c-%d8%a7%d8%a4%d8%b2%d9%88%d9%86%d9%88.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۲۰ مرداد ۱۳۹۲",
+    "related": false
   },
   {
     "id": 6016,
@@ -269,7 +1820,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/yaddast/6016/%d9%82%d9%88%d9%84%d9%88%d9%86%d9%88%d9%86-%d9%82%d8%a7%d8%b1%d8%a7-%db%8c%d8%a7%d8%b2%db%8c%d8%b3%db%8c-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "other",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۸ مرداد ۱۳۹۲",
+    "related": false
   },
   {
     "id": 5982,
@@ -277,7 +1831,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/5982/%d8%b9%d8%b2%db%8c%d8%b2-%d9%85%d8%ad%d8%b3%d9%86%db%8c%e2%80%8c%d9%86%db%8c%d9%86-%d8%a7%d8%af%d8%a8%db%8c-%d8%aa%d8%af%d9%82%db%8c%d9%82%db%8c-%d9%81%d8%b9%d8%a7%d9%84%db%8c%d8%aa%db%8c.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۶ مرداد ۱۳۹۲",
+    "related": false
   },
   {
     "id": 5865,
@@ -285,7 +1842,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/5865/%d8%a8%d8%a7%d9%8a%d8%b1%d8%a7%d9%85-%d9%82%d9%88%d8%b4%d9%88-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "جمعه ۲۱ تیر ۱۳۹۲",
+    "related": false
   },
   {
     "id": 5789,
@@ -293,7 +1853,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/5789/%d8%b5%d9%84%d8%ad-%d9%8a%d8%a7%d9%86%d9%8a%d8%b3-%d8%b1%d9%8a%d8%aa%d8%b3%d9%88%d8%b3-%da%86%d8%a6%d9%88%d9%8a%d8%b1%d9%86-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "پنجشنبه ۱۳ تیر ۱۳۹۲",
+    "related": false
   },
   {
     "id": 5676,
@@ -301,7 +1864,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/yaddast/5676/%d8%a7%d9%88%d8%b3%d8%aa%d8%a7%d8%af-%da%86%d9%86%da%af%db%8c%d8%b2-%d9%85%d9%87%d8%af%db%8c-%d9%be%d9%88%d8%b1%d8%a7-%d8%b9%d8%b4%d9%82-%d8%a7%d9%88%d9%84%d8%b3%d9%88%d9%86-%d8%ad%d8%b3%d9%86.html",
     "category": "other",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۵ تیر ۱۳۹۲",
+    "related": false
   },
   {
     "id": 5611,
@@ -309,7 +1875,54 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/5611/%d8%b9%d9%85%d8%b1%d8%a7%d9%86-%d8%b5%d9%84%d8%a7%d8%ad%d9%8a-%d9%86%d8%ba%d9%85%d9%87%e2%80%8c%d8%b3%d9%8a%e2%80%8c%d9%86%d9%8a%d9%86-%d8%a2%d9%84%d9%88%d9%88%d9%8a%d9%84%d8%a7%d8%8c%d9%83%d9%88.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "جمعه ۳۱ خرداد ۱۳۹۲",
+    "related": false
+  },
+  {
+    "id": 5575,
+    "title": "شکیللی گزارش: صابر ادبی انجومنی‌نین سئچگی مجلیسیندن",
+    "url": "https://ishiq.net/xəbər/5575/5575.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۳۰ خرداد ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 5569,
+    "title": "صابر ادبی انجومنی‌نین اداره هئیتی سئچیلدی",
+    "url": "https://ishiq.net/xəbər/5569/صابر-ادبی-انجومنی‌نین-اداره-هئیتی-سئچ.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۳۰ خرداد ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 5542,
+    "title": "صابر ادبی انجومنی‌نین نوبتی ییغینجاغیندا, اداره هئیتی سئچیله‌جکدیر.",
+    "url": "https://ishiq.net/xəbər/5542/صابر-ادبی-انجومنی‌نین-نوبتی-ییغینجا-2.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۲۷ خرداد ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 5442,
+    "title": "دکتر علی‌اکبر ترابی؛ جامعه‌شناس برجسته‌ی ایران/ حسن ریاضی(ایلدیریم)",
+    "url": "https://ishiq.net/məqalə/5442/دكتر-علي‌اكبر-ترابي؛-جامعه‌شناس-برج.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۳۰ تیر ۱۳۹۵",
+    "related": true
   },
   {
     "id": 5321,
@@ -317,7 +1930,32 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/5321/%d9%82%d8%a7%d9%81%d9%84%d8%a7%d9%86%d8%aa%d9%8a%e2%80%8c%d9%86%d9%8a%d9%86-%d8%b9%d8%a4%d9%85%d9%88%d8%b1-%d8%a2%d9%8a%d9%86%d8%a7%d8%b3%d9%8a%d9%86%d8%a7-%d8%a8%d8%a7%d8%ae%db%8c%d8%b4.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۳۰ اردیبهشت ۱۳۹۲",
+    "related": false
+  },
+  {
+    "id": 5222,
+    "title": "“توت آغاجی” وئبلاگی تزه‌لندی",
+    "url": "https://ishiq.net/xəbər/5222/توت-آغاجی-وئبلاگی-تزه‌لندی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۲۱ اردیبهشت ۱۳۹۲",
+    "related": true
+  },
+  {
+    "id": 5177,
+    "title": "مرادعلی قریشی (م.قافلانتی) ۸۰ یاشیندا (۱۳۱۲–۱۳۹۲) / ائلدار موغانلی",
+    "url": "https://ishiq.net/xəbər/5177/مرادعلي-قريشي-م-قافلانتي-80-یاشیندا.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ائلدار موغانلی",
+    "date": "شنبه ۲۱ اردیبهشت ۱۳۹۲",
+    "related": true
   },
   {
     "id": 5016,
@@ -325,7 +1963,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/5016/%d8%a8%d8%a7%d8%b4%d9%82%d8%a7-%d9%81%d8%b5%db%8c%d9%84-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۷ اردیبهشت ۱۳۹۲",
+    "related": false
+  },
+  {
+    "id": 4864,
+    "title": "سایت “ایشیق” در آئینه‌ی آمار مخاطبین",
+    "url": "https://ishiq.net/xəbər/4864/4864.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۲۴ فروردین ۱۳۹۲",
+    "related": true
   },
   {
     "id": 4834,
@@ -333,7 +1985,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/4834/%d9%85%d9%84%d8%a7%d9%86%d8%b5%d8%b1%d8%a7%d9%84%d8%af%db%8c%d9%86-%d8%a2%d8%b3%db%8c%d8%a7%d9%86%db%8c%d9%86-%d8%a7%d9%88%db%8c%d8%a7%d9%86%d9%85%d8%a7-%d8%af%d8%a4%d9%88%d8%b1%d9%88.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۱۹ فروردین ۱۳۹۲",
+    "related": false
   },
   {
     "id": 4751,
@@ -341,7 +1996,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/4751/%d8%b3%db%8c%d8%b1%d9%84%db%8c-%d8%b3%d9%88%d8%b1%d8%a7%d9%82%d9%84%db%8c-%db%8c%d9%88%d9%84%d9%84%d8%a7%d8%b1%d8%af%d8%a7-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۱۲ فروردین ۱۳۹۲",
+    "related": false
   },
   {
     "id": 4359,
@@ -349,7 +2007,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/4359/%d8%a7%d9%88%d8%b1%d9%87%e2%80%8c%db%8c%db%8c%d9%85%db%8c%d9%86-%d8%a7%db%8c%d8%b4%db%8c%d8%ba%db%8c%d9%86%d8%af%d8%a7-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۲۸ بهمن ۱۳۹۱",
+    "related": false
   },
   {
     "id": 4312,
@@ -357,7 +2018,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/4312/%d8%b5%d9%85%d8%af-%d9%88%d9%88%d8%b1%d8%ba%d9%88%d9%86%d9%88%d9%86-%d8%b4%d8%b9%d8%b1%d9%8a-%d8%a7%d8%a4%d8%aa%d8%b1%d9%8a-%d8%a8%d8%a7%d8%ae%d9%80%db%8c%d8%b4%d8%af%d8%a7-%d8%ad%d8%b3%d9%86-%d8%a7.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۲۲ بهمن ۱۳۹۱",
+    "related": false
   },
   {
     "id": 4248,
@@ -365,7 +2029,32 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/yaddast/4248/%d8%b4%d8%a6%d8%b1%d8%8c-%d9%82%d9%88%d8%b1%d8%af-%d9%88-%d8%aa%d9%88%d9%84%da%a9%d9%88%d9%86%d9%88%d9%86-%d8%a7%d9%88%d9%88%d8%a7-%da%86%db%8c%d8%ae%d9%85%d8%a7%d8%b3%db%8c-%d8%b1%d8%b6%d8%a7-%d9%86.html",
     "category": "other",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۲۱ بهمن ۱۳۹۱",
+    "related": false
+  },
+  {
+    "id": 3769,
+    "title": "گؤرکملی آذربایجانلی انکولوژیست “دکتر عیسی بایبوردی” حیاتا گؤز یومدو!",
+    "url": "https://ishiq.net/xəbər/3769/گؤرکملی-آذربایجانلی-انکولوژیست-دکتر.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۷ دی ۱۳۹۱",
+    "related": true
+  },
+  {
+    "id": 3747,
+    "title": "آذربایجان ادبی دیلی‌نین گونئی قولو-(۱): مقدمه/ فیروز رفاهی",
+    "url": "https://ishiq.net/məqalə/3747/آذربایجان-ادبی-دیلی‌نین-گونئی-قولو-ف.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "فیروز رفاهی",
+    "date": "پنجشنبه ۷ دی ۱۳۹۱",
+    "related": true
   },
   {
     "id": 3707,
@@ -373,7 +2062,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/3707/%d8%a7%d9%86%d8%b3%d8%a7%d9%86%d9%84%d8%a7%d8%b1%db%8c%d9%86-%d8%af%d9%88%d8%af%d8%a7%d8%ba%db%8c%d9%86%d8%af%d8%a7-%da%af%d9%88%d9%84%d9%88%d8%b4-%da%af%d9%88%d9%84%d9%88-%d8%a7%da%a9%d9%86-%d8%b4.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۲ دی ۱۳۹۱",
+    "related": false
+  },
+  {
+    "id": 3579,
+    "title": "حبیب ساهر: تورکجه یازان هر شاعره آلقیش اولسون، آلقیش اولسون!/ میانالی علیرضا",
+    "url": "https://ishiq.net/məqalə/3579/حبيب-ساهر-تورکجه-يازان-هر-شاعره-آلقيش-ا.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "میانالی علیرضا",
+    "date": "جمعه ۲۴ آذر ۱۳۹۱",
+    "related": true
   },
   {
     "id": 3572,
@@ -381,7 +2084,32 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/3572/%d8%a2%d8%b1%d8%b2%d9%88%d8%af%d8%a7%d9%86-%d8%a2%d8%b1%d8%b2%db%8c-%db%8c%d8%a7-%d8%ad%d8%b3%d9%86-%d8%a7%d9%8a%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85-%d8%a7%d9%88%d8%b3.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "جمعه ۲۴ آذر ۱۳۹۱",
+    "related": false
+  },
+  {
+    "id": 3568,
+    "title": "«سحر ایشیقلانیر» [حبیب ساهر] و تراژدی «خزان»/ همت شهبازی",
+    "url": "https://ishiq.net/məqalə/3568/سحر-ايشيقلانير-حبیب-ساهر-و-تراژدي-خ.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "همت شهبازی",
+    "date": "جمعه ۲۴ آذر ۱۳۹۱",
+    "related": true
+  },
+  {
+    "id": 3469,
+    "title": "نیم نگاهی به زندگی و آثار مجید امین مؤید/ حسن ریاضی",
+    "url": "https://ishiq.net/məqalə/3469/نیم-نگاهی-به-زندگی-و-آثار-مجید-امین-مؤید.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۹ آبان ۱۳۹۲",
+    "related": true
   },
   {
     "id": 2695,
@@ -389,7 +2117,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/2695/%d8%b3%d8%a7%d9%84%d8%ae%db%8c%d9%85-%d8%b3%d8%a4%db%8c%d9%88%d8%af-%d8%aa%d8%a7%d8%b8%d9%85-%d8%ad%da%a9%d9%85%d8%aa.html",
     "category": "translation",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۲ آبان ۱۳۹۱",
+    "related": false
   },
   {
     "id": 2692,
@@ -397,7 +2128,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/2692/%db%8c%d8%a7%d9%86%d8%ba%db%8c-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۲ آبان ۱۳۹۱",
+    "related": false
   },
   {
     "id": 2540,
@@ -405,7 +2139,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/2540/%d9%81%d8%b1%d8%a7%d8%ae%d9%88%d8%a7%d9%86-%d8%b9%d8%b4%d9%82-%d8%ad%d8%b3%d9%86-%d8%b1%db%8c%d8%a7%d8%b6%db%8c%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "پنجشنبه ۲۰ مهر ۱۳۹۱",
+    "related": false
   },
   {
     "id": 2502,
@@ -413,7 +2150,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/2502/%d8%b3%d8%aa%d8%a7%d8%b1-%da%af%d9%88%d9%84%e2%80%8c%d9%85%d8%ad%d9%85%d8%af%d9%8a%e2%80%8c-%d8%af%d8%a7%d8%ba-%d9%87%d8%a7%d9%88%d8%a7%d9%84%d9%8a%d8%8c-%d9%8a%d9%88%d8%b1%d8%af-%d8%a8%d9%88%d9%8a.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۱۷ مهر ۱۳۹۱",
+    "related": false
   },
   {
     "id": 2146,
@@ -421,7 +2161,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/2146/%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85-%da%a9%d8%a4%d9%86%d9%88%d9%84-%d9%82%d9%88%d8%b4%d9%88%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۷ شهریور ۱۳۹۱",
+    "related": false
   },
   {
     "id": 2041,
@@ -429,7 +2172,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/2041/%d9%88%d8%b7%d9%86-%d8%af%d8%a7%d8%ba%d9%84%d8%a7%d9%86%d8%af%db%8c-%d8%af%d8%a7%d8%ba%d9%84%d8%a7%d9%86%d8%af%db%8c-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۲۴ مرداد ۱۳۹۱",
+    "related": false
   },
   {
     "id": 1966,
@@ -437,7 +2183,65 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/yaddast/1966/%da%af%d9%88%d9%84%da%af%d9%88%d9%84%d8%b1-%d8%b1%d8%b6%d8%a7-%d9%86%d9%88%d9%87%e2%80%8c%d8%b3%db%8c.html",
     "category": "other",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۱۵ مرداد ۱۳۹۱",
+    "related": false
+  },
+  {
+    "id": 1955,
+    "title": "هنوز هم…",
+    "url": "https://ishiq.net/yaddast/1955/هنوز-هم-مرتضی-مجدفر.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "مرتضی مجدفر",
+    "date": "جمعه ۱۳ مرداد ۱۳۹۱",
+    "related": true
+  },
+  {
+    "id": 1814,
+    "title": "شکیللی گزارش / آذربایجان قادین شعری آخشامی",
+    "url": "https://ishiq.net/xəbər/1814/آذربايجان-قادين-شعري-آخشامي-شكيللي-گز.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۹ مرداد ۱۳۹۱",
+    "related": true
+  },
+  {
+    "id": 1601,
+    "title": "“یئنی تبریز”، اوستاد هریسی‌نی عزیزله‌دی",
+    "url": "https://ishiq.net/xəbər/1601/یئنی-نبریز،-اوستاد-هریسی‌نی-عزیزله‌.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "دوشنبه ۱۹ تیر ۱۳۹۱",
+    "related": true
+  },
+  {
+    "id": 1554,
+    "title": "آلبوم / «کوراوغلو – ائیواز» کنسرتی (ایکینجی گئجه‌‌)",
+    "url": "https://ishiq.net/xəbər/1554/شکیل‌لر-کوراوغلو-ائیواز-کنسرتی-ای.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۲۸ خرداد ۱۳۹۱",
+    "related": true
+  },
+  {
+    "id": 1540,
+    "title": "شکیل‌لر: «کوراوغلو – ائیواز» کنسرتی (بیرینجی گئجه‌‌)",
+    "url": "https://ishiq.net/xəbər/1540/شکیل‌لر-کوراوغلو-ائیواز-کنسرتی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "چهارشنبه ۲۴ خرداد ۱۳۹۱",
+    "related": true
   },
   {
     "id": 1466,
@@ -445,7 +2249,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/1466/%d9%87%d9%84%d9%87%e2%80%8c%d8%af%d9%8a%d8%b1-%da%a9%d9%8a-%d8%ad%d8%b3%d9%86-%d8%a7%d9%8a%d9%84%d8%af%d9%8a%d8%b1%d9%8a%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۱۷ خرداد ۱۳۹۱",
+    "related": false
   },
   {
     "id": 1219,
@@ -453,7 +2260,21 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/yaddast/1219/%d9%88%d8%af%d8%a7%d8%b9%d9%84%d8%a7%d8%b4%d9%85%d8%a7-%d9%85%da%a9%d8%aa%d9%88%d8%a8%d9%88-%da%af%d8%a7%d8%a8%d8%b1%db%8c%d9%84-%da%af%d8%a7%d8%b1%d8%b3%db%8c%d8%a7-%d9%85%d8%a7%d8%b1%da%a9%d8%b2.html",
     "category": "other",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "پنجشنبه ۲۸ اردیبهشت ۱۳۹۱",
+    "related": false
+  },
+  {
+    "id": 1152,
+    "title": "آذربایجان دیلی، آنادیلیم / حسن ایلدیریم",
+    "url": "https://ishiq.net/məqalə/1152/آذربایجان-دیلی،-آنادیلیم-حسن-ایلدیری.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۸ آذر ۱۳۹۲",
+    "related": true
   },
   {
     "id": 876,
@@ -461,7 +2282,43 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/876/%d8%a7%d9%88%d9%84%d8%af%d9%88%d8%b2%d9%84%d8%a7%d8%b1%d8%8c-%d8%a8%d8%a7%d8%ae%d9%8a%d8%b4%d9%84%d8%a7%d8%b1-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۱۲ فروردین ۱۳۹۱",
+    "related": false
+  },
+  {
+    "id": 857,
+    "title": "آخرین نامه بهزاد بهزادی به همکاران خود در فصلنامه آذری (دستخط استاد بهزادی)",
+    "url": "https://ishiq.net/sənəd/857/آخرين-نامه-بهزاد-بهزادی-به-همکاران-خود.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۱۲ فروردین ۱۳۹۱",
+    "related": true
+  },
+  {
+    "id": 841,
+    "title": "خزانلار سسله‌نیر (اوستاد حبیب ساهرین «خزانلار» شعری‌نین تحلیلی)",
+    "url": "https://ishiq.net/m%c9%99qal%c9%99/841/%d8%ae%d8%b2%d8%a7%d9%86%d9%84%d8%a7%d8%b1-%d8%b3%d8%b3%d9%84%d9%87%e2%80%8c%d9%86%d9%8a%d8%b1-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "شنبه ۲۵ آذر ۱۴۰۲",
+    "related": false
+  },
+  {
+    "id": 709,
+    "title": "خاطره‌لی شکیل: بالاش آذراوغلونون کرج‌ده عزیزله‌مه مراسمی",
+    "url": "https://ishiq.net/sənəd/709/خاطره‌لی-شکیل-بالاش-آذراوغلونون-کرج.html",
+    "category": "other",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "شنبه ۱۵ بهمن ۱۳۹۰",
+    "related": true
   },
   {
     "id": 693,
@@ -469,7 +2326,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/seir/693/%d8%ad%d8%b3%d9%86-%d8%a7%d9%8a%d9%84%d8%af%d9%8a%d8%b1%d9%8a%d9%85-%da%af%d9%88%d9%84%d9%84%d9%87%e2%80%8c%d9%86%d9%86-%d8%a7%d9%8a%d9%84%d8%ba%d9%8a%d9%85%e2%80%8c%d9%84%d8%a7%d8%b1.html",
     "category": "poem",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "سه‌شنبه ۱۱ بهمن ۱۳۹۰",
+    "related": false
   },
   {
     "id": 597,
@@ -477,7 +2337,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/597/%d8%af%d9%88%d9%86%db%8c%d8%a7-%d8%b4%d8%a7%d8%b9%d8%b1%d9%8a-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%88%d9%87%d8%a7%d8%a8-%d8%a7%d9%84%d8%a8%db%8c%d8%a7%d8%aa%db%8c-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "چهارشنبه ۲۱ دی ۱۳۹۰",
+    "related": false
   },
   {
     "id": 460,
@@ -485,7 +2348,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/460/%da%af%d9%81%d8%aa%da%af%d9%88%db%8c-%d9%86%d8%ac%d8%a7%d8%aa%d9%8a-%d8%b2%da%a9%d8%b1%d9%8a-%d8%a8%d8%a7-%d9%8a%d8%a6%d9%88%d8%aa%d8%b4%d9%86%da%a9%d9%88-%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%86.html",
     "category": "translation",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "پنجشنبه ۱ دی ۱۳۹۰",
+    "related": false
   },
   {
     "id": 384,
@@ -493,7 +2359,10 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/384/%d8%af%d9%88%d9%86%db%8c%d8%a7-%d8%b4%d8%a7%d8%b9%d8%b1%db%8c-%d8%a2%d9%86%d8%a7-%d8%a2%d8%ae%d9%85%d8%a7%d8%aa%d9%88%d9%88%d8%a7-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۲۰ آذر ۱۳۹۰",
+    "related": false
   },
   {
     "id": 317,
@@ -501,7 +2370,43 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/317/%d9%86%d8%a7%d8%b8%d9%85-%d8%ad%da%a9%d9%85%d8%aa%d9%8a%d9%86-%d8%b1%d9%88%d9%85%d8%a7%d9%86%d9%84%d8%a7%d8%b1%d9%8a-%d8%ad%d8%b3%d9%86-%d8%a7%db%8c%d9%84%d8%af%db%8c%d8%b1%db%8c%d9%85.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "دوشنبه ۷ آذر ۱۳۹۰",
+    "related": false
+  },
+  {
+    "id": 262,
+    "title": "شعر معاصر آذربایجان / هادی قاراچای",
+    "url": "https://ishiq.net/məqalə/262/شعر-معاصر-آذربایجان-هادی-قاراچای.html",
+    "category": "literary",
+    "month": "",
+    "source": "ishiq",
+    "author": "هادی قاراچای",
+    "date": "سه‌شنبه ۱۵ آذر ۱۳۹۰",
+    "related": true
+  },
+  {
+    "id": 196,
+    "title": "آلبوم / استاد شیدا و استاد بارزین خاطره گئجه‌سی",
+    "url": "https://ishiq.net/xəbər/196/شکیل‌لر-استاد-شیدا-و-استاد-بارزین-خاط.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "جمعه ۴ آذر ۱۳۹۰",
+    "related": true
+  },
+  {
+    "id": 155,
+    "title": "آلبوم / مدرن آذربایجان شعری گئجه‌سی",
+    "url": "https://ishiq.net/xəbər/155/شکیل‌لر-مدرن-آذربایجان-شعری-گئجه‌سی.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "پنجشنبه ۳ آذر ۱۳۹۰",
+    "related": true
   },
   {
     "id": 97,
@@ -509,6 +2414,20 @@ export const ishiqPosts = [
     "url": "https://ishiq.net/m%c9%99qal%c9%99/97/%d8%af%d9%88%d9%86%d9%8a%d8%a7-%d8%b4%d8%a7%d8%b9%d9%8a%d8%b1%db%8c%d8%8c-%d9%86%d8%a7%d8%b8%d9%8a%d9%85-%d8%ad%d9%8a%d9%83%d9%85%d8%aa-%d8%ad%d8%b3%d9%86-%d8%a7%d9%8a%d9%84%d8%af%d9%8a%d8%b1%d9%8a.html",
     "category": "literary",
     "month": "",
-    "source": "ishiq"
+    "source": "ishiq",
+    "author": "حسن ریاضی (ایلدیریم)",
+    "date": "یکشنبه ۲۹ آبان ۱۳۹۰",
+    "related": false
+  },
+  {
+    "id": 83,
+    "title": "آذربایجان مدرن شعر گئجه‌سی تهراندا",
+    "url": "https://ishiq.net/xəbər/83/آذربایجان-مدرن-شعر-گئجه‌سی-تهراندا.html",
+    "category": "news",
+    "month": "",
+    "source": "ishiq",
+    "author": "ایشیق",
+    "date": "یکشنبه ۲۲ آبان ۱۳۹۰",
+    "related": true
   }
 ];

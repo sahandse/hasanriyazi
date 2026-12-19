@@ -1,5 +1,10 @@
-export const isAz = new URLSearchParams(location.search).get('lang') === 'az';
-const dictionary: Record<string,string> = {
+import { english } from './english';
+export type Language = 'fa' | 'az' | 'en';
+const requested = new URLSearchParams(location.search).get('lang');
+export const language: Language = requested==='az'||requested==='en'?requested:'fa';
+export const isAz=language==='az';
+export const isEn=language==='en';
+const azeri: Record<string,string> = {
 'منبع زندگی‌نامه':'Bioqrafiyanın mənbəyi',
 'مشاهده در آپارات':'Aparatda izləyin',
 '۵۲ دقیقه':'52 dəq',
@@ -132,13 +137,33 @@ const dictionary: Record<string,string> = {
 'اگر ویدیو پخش نشد، در آپارات تماشا کنید ↗':'Video açılmasa, Aparatda izləyin ↗',
 'پیوند یادمان کپی شد.':'Saytın keçidi kopyalandı.',
 'برای اشتراک، نشانی صفحه را از مرورگر کپی کنید.':'Paylaşmaq üçün səhifənin ünvanını brauzerdən kopyalayın.',
-'تصویر در ویکی‌مدیا قابل مشاهده است.':'Foto Wikimedia-da mövcuddur.'
+'تصویر در ویکی‌مدیا قابل مشاهده است.':'Foto Wikimedia-da mövcuddur.',
+'زبان سایت':'Saytın dili',
+'۲۰۱۴':'2014',
+'ا':'İ'
 };
-export function tr(value: string) { return isAz ? (dictionary[value] ?? value) : value; }
-function replaceText(value:string){ const trimmed=value.trim(); const translated=dictionary[trimmed]; if(translated)return value.replace(trimmed,translated); if(trimmed.startsWith('پخش '))return 'İzlə: '+tr(trimmed.slice(4)); if(trimmed.startsWith('جلد '))return tr(trimmed.slice(4))+' üz qabığı';return value; }
+const dictionary=language==='en'?english:azeri;
+export function tr(value: string) { return language==='fa'?value:(dictionary[value] ?? value); }
+function replaceText(value:string){ const trimmed=value.trim(); const translated=dictionary[trimmed]; if(translated)return value.replace(trimmed,translated); if(trimmed.startsWith('پخش '))return (isEn?'Play: ':'İzlə: ')+tr(trimmed.slice(4)); if(trimmed.startsWith('جلد '))return isEn?'Cover of '+tr(trimmed.slice(4)):tr(trimmed.slice(4))+' üz qabığı';return value; }
 export function localize(root:Node=document.body){
- if(!isAz)return;
+ if(language==='fa')return;
  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;n.nodeValue=replaceText(n.nodeValue??'')}
  if(root instanceof Element){for(const e of [root,...Array.from(root.querySelectorAll('[aria-label],[alt],[placeholder],[title]'))])for(const attr of ['aria-label','alt','placeholder','title']){const v=e.getAttribute(attr);if(v)e.setAttribute(attr,replaceText(v))}}
 }
-export function otherLanguageURL(){const url=new URL(location.href);if(isAz)url.searchParams.delete('lang');else url.searchParams.set('lang','az');return url.href}
+export const languages: {id: Language; label:string; short:string}[] = [{id:'fa',label:'فارسی',short:'FA'},{id:'az',label:'Azərbaycanca',short:'AZ'},{id:'en',label:'English',short:'EN'}];
+export function languageURL(target:Language){const url=new URL(location.href);if(target==='fa')url.searchParams.delete('lang');else url.searchParams.set('lang',target);return url.href}
+const normalize=(value:string)=>value.toLowerCase().normalize('NFKD').replace(/\p{Mark}/gu,'').replace(/ı/g,'i').replace(/ə/g,'e').replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[،,‌\s-]+/g,'');
+export function matchesTitle(title:string,query:string){const needle=normalize(query);return [title,azeri[title],english[title]].filter(Boolean).some(value=>normalize(value).includes(needle))}
+export const metadata={
+ fa:{title:'حسن ریاضی (ایلدیریم) | یادمان زندگی و آثار',description:'یادمان حسن ریاضی، ایلدیریم؛ شاعر، نویسنده، مترجم و روزنامه‌نگار آذربایجانی. زندگی‌نامه، آثار، مصاحبه‌ها و خاطرات.',og:'fa_IR'},
+ az:{title:'Həsən Riyazi (İldırım) | Xatirə',description:'Azərbaycanlı şair, yazıçı, tərcüməçi və jurnalist Həsən Riyazinin (İldırım) həyatı, əsərləri, müsahibələri və xatirələri.',og:'az_AZ'},
+ en:{title:'Hassan Riyazi (Ildirim) | Life and Literary Legacy',description:'A memorial to Azerbaijani poet, writer, translator and journalist Hassan Riyazi (Ildirim). Explore his biography, works, interviews and photographs.',og:'en_US'}
+};
+export function applyLocaleMetadata(){const m=metadata[language];document.documentElement.lang=language;document.documentElement.dir=language==='fa'?'rtl':'ltr';document.title=m.title;
+ document.querySelector('meta[name=description]')?.setAttribute('content',m.description);
+ document.querySelector('meta[property="og:title"]')?.setAttribute('content',m.title);
+ document.querySelector('meta[property="og:description"]')?.setAttribute('content',m.description);
+ document.querySelector('meta[property="og:locale"]')?.setAttribute('content',m.og);
+ const url=new URL(languageURL(language));url.hash='';document.querySelector('link[rel=canonical]')?.setAttribute('href',url.href);
+ document.querySelector('meta[property="og:url"]')?.setAttribute('content',url.href);
+}

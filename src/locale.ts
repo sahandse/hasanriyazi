@@ -1,6 +1,7 @@
 import { english } from './english';
+import {pathParts,sitePath} from './routes';
 export type Language = 'fa' | 'az' | 'en';
-const requested = new URLSearchParams(location.search).get('lang') || location.pathname.match(/\/(az|en)\/(?:blog\/)?(?:index\.html)?$/)?.[1];
+const requested = new URLSearchParams(location.search).get('lang') || pathParts(location.pathname).language;
 export const language: Language = requested==='az'||requested==='en'?requested:'fa';
 export const isAz=language==='az';
 export const isEn=language==='en';
@@ -151,9 +152,9 @@ export function localize(root:Node=document.body){
  if(root instanceof Element){for(const e of [root,...Array.from(root.querySelectorAll('[aria-label],[alt],[placeholder],[title]'))])for(const attr of ['aria-label','alt','placeholder','title']){const v=e.getAttribute(attr);if(v)e.setAttribute(attr,replaceText(v))}}
 }
 export const languages: {id: Language; label:string; short:string}[] = [{id:'fa',label:'فارسی',short:'FA'},{id:'az',label:'Azərbaycanca',short:'AZ'},{id:'en',label:'English',short:'EN'}];
-export function languageURL(target:Language){const url=new URL(location.href);url.searchParams.delete('lang');const journal=/\/blog\/(?:index\.html)?$/.test(url.pathname);const root=url.pathname.replace(/\/blog\/(?:index\.html)?$/,'/').replace(/\/(az|en)\/(?:index\.html)?$/,'/').replace(/index\.html$/,'');url.pathname=root.replace(/\/?$/,'/')+(target==='fa'?'':target+'/')+(journal?'blog/':'');return url.href}
+export function languageURL(target:Language){const url=new URL(location.href);url.searchParams.delete('lang');const p=pathParts(url.pathname);const post=p.post||url.searchParams.get('post')||'';const valid=/^(blog|ishiq)-\d+$/.test(post);url.pathname=sitePath(p.base,target,p.journal,valid?post:'');if(p.journal&&valid)url.searchParams.delete('post');return url.href}
 const normalize=(value:string)=>value.toLowerCase().normalize('NFKD').replace(/\p{Mark}/gu,'').replace(/ı/g,'i').replace(/ə/g,'e').replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[،,‌\s-]+/g,'');
-export function matchesTitle(title:string,query:string){const needle=normalize(query);return [title,azeri[title],english[title]].filter(Boolean).some(value=>normalize(value).includes(needle))}
+export function matchesTitle(title:string,query:string){const needle=normalize(query);return [title,azeri[title],english[title]].filter((value):value is string=>typeof value==='string').some(value=>normalize(value).includes(needle))}
 export const metadata={
  fa:{title:'حسن ریاضی (ایلدیریم) | یادمان زندگی و آثار',description:'یادمان حسن ریاضی، ایلدیریم؛ شاعر، نویسنده، مترجم و روزنامه‌نگار آذربایجانی. زندگی‌نامه، آثار، مصاحبه‌ها و خاطرات.',og:'fa_IR'},
  az:{title:'Həsən Riyazi (İldırım) | Xatirə',description:'Azərbaycanlı şair, yazıçı, tərcüməçi və jurnalist Həsən Riyazinin (İldırım) həyatı, əsərləri, müsahibələri və xatirələri.',og:'az_AZ'},

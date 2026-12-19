@@ -1,4 +1,7 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {entries,texts,validate} from './content.mjs';
+const data=entries(),full=texts();validate(data,full);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const root='https://sahandse.github.io/hasanriyazi/';
 const base=readFileSync('dist/index.html','utf8');
 const locales=[
@@ -16,8 +19,19 @@ for(const [lang,dir,locale,title,description] of locales){
  const blogTitle=lang==='fa'?'وبلاگ ادبی ایلدیریم | آرشیو توت آغاجی و ایشیق':lang==='az'?'İldırımın ədəbi bloqu | Tut ağacı və İşıq':'Ildirim’s Literary Journal | Tut Aghaji and Ishiq';
  let journal=html.replace(/<title>.*?<\/title>/, '<title>'+blogTitle+'</title>').replace(/(<meta property="og:title" content=")[^"]*/, '$1'+blogTitle).replace(/(<link rel="canonical" href=")[^"]*/, '$1'+root+blogPath).replace(/(<meta property="og:url" content=")[^"]*/, '$1'+root+blogPath).replace(/(hreflang="[^"]+" href="https:\/\/sahandse.github.io\/hasanriyazi\/(?:az\/|en\/)?)"/g,'$1blog/"').replace(/(href|src)="(\.\.\/|\.\/)assets\//g,'$1="'+(lang==='fa'?'../':'../../')+'assets/');
  writeFileSync('dist/'+blogPath+'index.html',journal);
+ for(const post of data){
+  const entryPath=blogPath+post.key+'/', url=root+entryPath, articleTitle=esc(post.title)+' | '+blogTitle;
+  const source=post.source==='blog'?'Tut Aghaji':'Ishiq';
+  const desc=esc(post.title+' — '+source+' — '+blogTitle);
+  const localText=full[post.key];
+  let page=journal.replace(/<title>.*?<\/title>/,'<title>'+articleTitle+'</title>').replace(/(<meta property="og:title" content=")[^"]*/,'$1'+articleTitle).replace(/(<meta property="og:description" content=")[^"]*/,'$1'+desc).replace(/(<meta name="description" content=")[^"]*/,'$1'+desc).replace(/(<link rel="canonical" href=")[^"]*/,'$1'+url).replace(/(<meta property="og:url" content=")[^"]*/,'$1'+url).replace(/(hreflang="[^"]+" href="https:\/\/sahandse.github.io\/hasanriyazi\/(?:az\/|en\/)?blog\/)"/g,'$1'+post.key+'/"').replace(/(href|src)="((?:\.\.\/)+)assets\//g,'$1="../$2assets/');
+  // Index full authorized articles only. Archive previews retain shareable metadata but avoid thin-content indexing.
+  if(!localText)page=page.replace('</head>','<meta name="robots" content="noindex,follow"></head>');
+  page=page.replace(/<noscript>[\s\S]*?<\/noscript>/,`<noscript><main><h1>${esc(post.title)}</h1>${localText?`<p style="white-space:pre-wrap" dir="rtl">${esc(localText)}</p>`:''}<a href="${esc(post.url)}">${source} — ${lang==='fa'?'منبع اصلی':lang==='az'?'Orijinal mənbə':'Original source'}</a></main></noscript>`);
+  mkdirSync('dist/'+entryPath,{recursive:true});writeFileSync('dist/'+entryPath+'index.html',page);
+ }
 
 }
-const sitemapEntries=locales.flatMap(([l])=>['','blog/'].map(path=>'<url><loc>'+root+(l==='fa'?'':l+'/')+path+'</loc>'+locales.map(([a])=>'<xhtml:link rel="alternate" hreflang="'+a+'" href="'+root+(a==='fa'?'':a+'/')+path+'"/>').join('')+'</url>'));
+const sitemapEntries=locales.flatMap(([l])=>['','blog/',...data.filter(p=>full[p.key]).map(p=>'blog/'+p.key+'/')].map(path=>'<url><loc>'+root+(l==='fa'?'':l+'/')+path+'</loc>'+locales.map(([a])=>'<xhtml:link rel="alternate" hreflang="'+a+'" href="'+root+(a==='fa'?'':a+'/')+path+'"/>').join('')+'</url>'));
 writeFileSync('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'+sitemapEntries.join('')+'</urlset>');
 writeFileSync('dist/robots.txt','User-agent: *\nAllow: /\nSitemap: '+root+'sitemap.xml\n');
